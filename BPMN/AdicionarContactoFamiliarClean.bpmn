@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:omgdi="http://www.omg.org/spec/DD/20100524/DI" xmlns:omgdc="http://www.omg.org/spec/DD/20100524/DC" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="sid-38422fae-e03e-43a3-bef4-bd33b32041b2" targetNamespace="http://bpmn.io/bpmn" exporter="bpmn-js (https://demo.bpmn.io)" exporterVersion="18.29.0">
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:omgdi="http://www.omg.org/spec/DD/20100524/DI" xmlns:omgdc="http://www.omg.org/spec/DD/20100524/DC" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="sid-38422fae-e03e-43a3-bef4-bd33b32041b2" targetNamespace="http://bpmn.io/bpmn" exporter="bpmn-js (https://demo.bpmn.io)" exporterVersion="18.33.0">
   <collaboration id="Collaboration_114idff">
     <participant id="Participant_00bw00m" name="Sismtema Elderly Health - Adicionar Contacto Familiar" processRef="Process_1" />
     <participant id="Participant_1dw7dae" name="User" processRef="Process_1cvadod" />
@@ -69,6 +69,9 @@
     <intermediateCatchEvent id="Event_15nojk9" name="Contacto Familiar">
       <incoming>Flow_11ya5lo</incoming>
       <outgoing>Flow_0jlpccc</outgoing>
+      <dataOutputAssociation id="DataOutputAssociation_1ck79y0">
+        <targetRef>DataObjectReference_01is7e1</targetRef>
+      </dataOutputAssociation>
       <messageEventDefinition id="MessageEventDefinition_1auzl0n" />
     </intermediateCatchEvent>
     <intermediateCatchEvent id="Event_1r4y7pi" name="1 minuto">
@@ -99,6 +102,8 @@
       <outgoing>Flow_1lsry2z</outgoing>
       <messageEventDefinition id="MessageEventDefinition_018k5vm" />
     </startEvent>
+    <dataObjectReference id="DataObjectReference_01is7e1" name="Contacto Familiar" dataObjectRef="DataObject_132sux4" />
+    <dataObject id="DataObject_132sux4" />
   </process>
   <process id="Process_1cvadod" />
   <bpmndi:BPMNDiagram id="BpmnDiagram_1">
@@ -182,6 +187,12 @@
         <omgdc:Bounds x="212" y="392" width="36" height="36" />
         <bpmndi:BPMNLabel>
           <omgdc:Bounds x="188" y="435" width="87" height="40" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DataObjectReference_01is7e1_di" bpmnElement="DataObjectReference_01is7e1">
+        <omgdc:Bounds x="412" y="475" width="36" height="50" />
+        <bpmndi:BPMNLabel>
+          <omgdc:Bounds x="387" y="532" width="87" height="14" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
       <bpmndi:BPMNEdge id="Flow_1syc076_di" bpmnElement="Flow_1syc076">
@@ -295,6 +306,11 @@
       <bpmndi:BPMNEdge id="Flow_1mtgmzg_di" bpmnElement="Flow_1mtgmzg">
         <omgdi:waypoint x="350" y="370" />
         <omgdi:waypoint x="350" y="160" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DataOutputAssociation_1ck79y0_di" bpmnElement="DataOutputAssociation_1ck79y0">
+        <omgdi:waypoint x="457" y="422" />
+        <omgdi:waypoint x="430" y="449" />
+        <omgdi:waypoint x="430" y="475" />
       </bpmndi:BPMNEdge>
     </bpmndi:BPMNPlane>
   </bpmndi:BPMNDiagram>

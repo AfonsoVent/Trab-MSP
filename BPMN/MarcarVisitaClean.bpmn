@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<bpmn:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1r2ss8v" targetNamespace="http://bpmn.io/schema/bpmn" exporter="bpmn-js (https://demo.bpmn.io)" exporterVersion="18.29.0">
+<bpmn:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1r2ss8v" targetNamespace="http://bpmn.io/schema/bpmn" exporter="bpmn-js (https://demo.bpmn.io)" exporterVersion="18.33.0">
   <bpmn:collaboration id="Collaboration_080dkx4">
     <bpmn:participant id="Participant_1tsbg2r" name="Familiar" processRef="Process_109d3y5" />
     <bpmn:participant id="Participant_0k2fj9u" name="Sistema Elderly HEalth - Marcar Visita" processRef="Process_0tzodm3" />
@@ -38,9 +38,11 @@
     <bpmn:serviceTask id="Activity_1ochlty" name="Verificar se Pertence à Familiar">
       <bpmn:incoming>Flow_0oppal6</bpmn:incoming>
       <bpmn:outgoing>Flow_13p5wp7</bpmn:outgoing>
-      <bpmn:dataOutputAssociation id="DataOutputAssociation_1l98tjf">
-        <bpmn:targetRef>DataStoreReference_19cjyy2</bpmn:targetRef>
-      </bpmn:dataOutputAssociation>
+      <bpmn:property id="Property_1wywrnz" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="DataInputAssociation_0ik0mb5">
+        <bpmn:sourceRef>DataStoreReference_19cjyy2</bpmn:sourceRef>
+        <bpmn:targetRef>Property_1wywrnz</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
     </bpmn:serviceTask>
     <bpmn:dataStoreReference id="DataStoreReference_19cjyy2" name="DB Contactos Familiares do Idoso" />
     <bpmn:exclusiveGateway id="Gateway_0a9taxr" name="Pertence à familia?">
@@ -84,8 +86,7 @@
     <bpmn:sequenceFlow id="Flow_17pwqzf" sourceRef="Gateway_0h2864f" targetRef="Activity_1jzlds6" />
     <bpmn:sequenceFlow id="Flow_0aaon5i" sourceRef="Activity_1jzlds6" targetRef="Event_0cvykjb" />
     <bpmn:sequenceFlow id="Flow_1li2ln0" sourceRef="Activity_0ljbakt" targetRef="Event_121ywz6" />
-    <bpmn:dataObjectReference id="DataObjectReference_0xncl1o" name="Horário de Visitas ao Idoso" dataObjectRef="DataObject_0gbg44u" />
-    <bpmn:dataObject id="DataObject_0gbg44u" />
+    <bpmn:dataStoreReference id="DataObjectReference_0xncl1o" name="Horário de Visitas ao Idoso" />
   </bpmn:process>
   <bpmn:process id="Process_0pxpydc">
     <bpmn:laneSet id="LaneSet_0208x6l" />
@@ -162,10 +163,10 @@
       <bpmndi:BPMNShape id="Activity_19gosx2_di" bpmnElement="Activity_0ljbakt">
         <dc:Bounds x="930" y="370" width="100" height="80" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="DataObjectReference_0xncl1o_di" bpmnElement="DataObjectReference_0xncl1o">
-        <dc:Bounds x="962" y="295" width="36" height="50" />
+      <bpmndi:BPMNShape id="DataStoreReference_1dxsmm7_di" bpmnElement="DataObjectReference_0xncl1o">
+        <dc:Bounds x="955" y="295" width="50" height="50" />
         <bpmndi:BPMNLabel>
-          <dc:Bounds x="1008" y="300.5" width="52" height="40" />
+          <dc:Bounds x="1008" y="301" width="87" height="27" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
       <bpmndi:BPMNEdge id="Flow_0oppal6_di" bpmnElement="Flow_0oppal6">
@@ -231,11 +232,6 @@
         <dc:Bounds x="160" y="80" width="990" height="90" />
         <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNEdge id="DataOutputAssociation_1l98tjf_di" bpmnElement="DataOutputAssociation_1l98tjf">
-        <di:waypoint x="310" y="450" />
-        <di:waypoint x="310" y="490" />
-        <di:waypoint x="335" y="490" />
-      </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="DataOutputAssociation_0imm132_di" bpmnElement="DataOutputAssociation_0imm132">
         <di:waypoint x="980" y="370" />
         <di:waypoint x="980" y="345" />
@@ -263,6 +259,11 @@
       <bpmndi:BPMNEdge id="Flow_13adc23_di" bpmnElement="Flow_13adc23">
         <di:waypoint x="950" y="480" />
         <di:waypoint x="950" y="260" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DataInputAssociation_0ik0mb5_di" bpmnElement="DataInputAssociation_0ik0mb5">
+        <di:waypoint x="330" y="490" />
+        <di:waypoint x="310" y="490" />
+        <di:waypoint x="310" y="450" />
       </bpmndi:BPMNEdge>
     </bpmndi:BPMNPlane>
   </bpmndi:BPMNDiagram>

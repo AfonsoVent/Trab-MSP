@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:omgdi="http://www.omg.org/spec/DD/20100524/DI" xmlns:omgdc="http://www.omg.org/spec/DD/20100524/DC" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="sid-38422fae-e03e-43a3-bef4-bd33b32041b2" targetNamespace="http://bpmn.io/bpmn" exporter="bpmn-js (https://demo.bpmn.io)" exporterVersion="18.29.0">
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:omgdi="http://www.omg.org/spec/DD/20100524/DI" xmlns:omgdc="http://www.omg.org/spec/DD/20100524/DC" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="sid-38422fae-e03e-43a3-bef4-bd33b32041b2" targetNamespace="http://bpmn.io/bpmn" exporter="bpmn-js (https://demo.bpmn.io)" exporterVersion="18.33.0">
   <collaboration id="Collaboration_0o6r23w">
     <participant id="Participant_0bqnphm" name="User" processRef="Process_0cvj416" />
     <participant id="Participant_0vpoctc" name="Sistema Elderly Health" processRef="Process_1uqviga" />
@@ -36,23 +36,6 @@
       <outgoing>Flow_1sy8495</outgoing>
       <messageEventDefinition id="MessageEventDefinition_0n9ebeo" />
     </intermediateCatchEvent>
-    <exclusiveGateway id="Gateway_09rrbw8" name="Que Operação Foi Selecionada?">
-      <incoming>Flow_1sy8495</incoming>
-      <incoming>Flow_1hh1k17</incoming>
-      <outgoing>Flow_0247jhc</outgoing>
-      <outgoing>Flow_04ykqs7</outgoing>
-      <outgoing>Flow_09ucr0d</outgoing>
-      <outgoing>Flow_10gbdgo</outgoing>
-      <outgoing>Flow_15lss0q</outgoing>
-    </exclusiveGateway>
-    <exclusiveGateway id="Gateway_0drlc8e">
-      <incoming>Flow_0jbbu49</incoming>
-      <incoming>Flow_0np5768</incoming>
-      <incoming>Flow_0tg3eh0</incoming>
-      <incoming>Flow_1hxtpx3</incoming>
-      <incoming>Flow_0co9tv0</incoming>
-      <outgoing>Flow_0s3ik0f</outgoing>
-    </exclusiveGateway>
     <serviceTask id="Activity_1e1xip3" name="Avaliar Operador">
       <incoming>Flow_1hcdgv8</incoming>
       <outgoing>Flow_07mw59l</outgoing>
@@ -62,19 +45,6 @@
       <outgoing>Flow_00zxsx8</outgoing>
       <messageEventDefinition id="MessageEventDefinition_1blae5j" />
     </intermediateCatchEvent>
-    <exclusiveGateway id="Gateway_0jjrf3p" name="Que ação o &#10;admin quer?">
-      <incoming>Flow_00zxsx8</incoming>
-      <incoming>Flow_0uvy2q6</incoming>
-      <outgoing>Flow_062bnga</outgoing>
-      <outgoing>Flow_1s0o5hd</outgoing>
-      <outgoing>Flow_0qtfigh</outgoing>
-    </exclusiveGateway>
-    <exclusiveGateway id="Gateway_0743uen">
-      <incoming>Flow_0mw4hrf</incoming>
-      <incoming>Flow_1mq93hc</incoming>
-      <incoming>Flow_0nyl8ar</incoming>
-      <outgoing>Flow_0waeswb</outgoing>
-    </exclusiveGateway>
     <sendTask id="Activity_1uv5y0o" name=".&#10;Verificar se Pretende fazer mais Operações">
       <incoming>Flow_0s3ik0f</incoming>
       <outgoing>Flow_1rh66gx</outgoing>
@@ -305,6 +275,36 @@
     <sequenceFlow id="Flow_0nchok3" sourceRef="Event_0kqur16" targetRef="Activity_0gzhpyk" />
     <sequenceFlow id="Flow_0z1ftog" name="Sim" sourceRef="Gateway_008vilh" targetRef="Activity_1o19ul8" />
     <sequenceFlow id="Flow_1raosii" sourceRef="Event_1pfbb3s" targetRef="Gateway_008vilh" />
+    <inclusiveGateway id="Gateway_09rrbw8" name="Que Operação Foi Selecionada?">
+      <incoming>Flow_1sy8495</incoming>
+      <incoming>Flow_1hh1k17</incoming>
+      <outgoing>Flow_15lss0q</outgoing>
+      <outgoing>Flow_10gbdgo</outgoing>
+      <outgoing>Flow_09ucr0d</outgoing>
+      <outgoing>Flow_04ykqs7</outgoing>
+      <outgoing>Flow_0247jhc</outgoing>
+    </inclusiveGateway>
+    <inclusiveGateway id="Gateway_0drlc8e">
+      <incoming>Flow_0co9tv0</incoming>
+      <incoming>Flow_1hxtpx3</incoming>
+      <incoming>Flow_0tg3eh0</incoming>
+      <incoming>Flow_0np5768</incoming>
+      <incoming>Flow_0jbbu49</incoming>
+      <outgoing>Flow_0s3ik0f</outgoing>
+    </inclusiveGateway>
+    <inclusiveGateway id="Gateway_0jjrf3p" name="Que ação o &#10;admin quer?">
+      <incoming>Flow_00zxsx8</incoming>
+      <incoming>Flow_0uvy2q6</incoming>
+      <outgoing>Flow_062bnga</outgoing>
+      <outgoing>Flow_1s0o5hd</outgoing>
+      <outgoing>Flow_0qtfigh</outgoing>
+    </inclusiveGateway>
+    <inclusiveGateway id="Gateway_0743uen">
+      <incoming>Flow_0mw4hrf</incoming>
+      <incoming>Flow_1mq93hc</incoming>
+      <incoming>Flow_0nyl8ar</incoming>
+      <outgoing>Flow_0waeswb</outgoing>
+    </inclusiveGateway>
   </process>
   <process id="Process_0nib88l" />
   <bpmndi:BPMNDiagram id="BpmnDiagram_1">
@@ -336,18 +336,6 @@
           <omgdc:Bounds x="1311" y="585" width="79" height="27" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Gateway_09rrbw8_di" bpmnElement="Gateway_09rrbw8" isMarkerVisible="true">
-        <omgdc:Bounds x="1445" y="535" width="50" height="50" />
-        <bpmndi:BPMNLabel>
-          <omgdc:Bounds x="1410" y="585" width="86" height="27" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_0jws4ka" bpmnElement="Gateway_0drlc8e" isMarkerVisible="true">
-        <omgdc:Bounds x="1685" y="535" width="50" height="50" />
-        <bpmndi:BPMNLabel>
-          <omgdc:Bounds x="1249" y="841" width="82" height="27" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Activity_1v9kvok_di" bpmnElement="Activity_1e1xip3">
         <omgdc:Bounds x="920" y="520" width="100" height="80" />
       </bpmndi:BPMNShape>
@@ -356,15 +344,6 @@
         <bpmndi:BPMNLabel>
           <omgdc:Bounds x="1300.5" y="697.5" width="79" height="27" />
         </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_0b34gwu" bpmnElement="Gateway_0jjrf3p" isMarkerVisible="true">
-        <omgdc:Bounds x="1285" y="873" width="50" height="50" />
-        <bpmndi:BPMNLabel>
-          <omgdc:Bounds x="1240" y="848" width="62" height="27" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="BPMNShape_0riy5k9" bpmnElement="Gateway_0743uen" isMarkerVisible="true">
-        <omgdc:Bounds x="1515" y="873" width="50" height="50" />
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Activity_1ae6gnx_di" bpmnElement="Activity_1uv5y0o">
         <omgdc:Bounds x="1770" y="520" width="100" height="80" />
@@ -457,6 +436,24 @@
         <bpmndi:BPMNLabel>
           <omgdc:Bounds x="1847" y="502" width="66" height="14" />
         </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_08oc3rl_di" bpmnElement="Gateway_09rrbw8">
+        <omgdc:Bounds x="1445" y="535" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <omgdc:Bounds x="1410" y="585" width="86" height="27" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_1m9ka8q_di" bpmnElement="Gateway_0drlc8e">
+        <omgdc:Bounds x="1685" y="535" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_13fr3zf_di" bpmnElement="Gateway_0jjrf3p">
+        <omgdc:Bounds x="1285" y="873" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <omgdc:Bounds x="1240" y="848" width="62" height="27" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_07pr952_di" bpmnElement="Gateway_0743uen">
+        <omgdc:Bounds x="1515" y="873" width="50" height="50" />
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="BPMNShape_0td6vq9" bpmnElement="Activity_0jdtxr0">
         <omgdc:Bounds x="310" y="780" width="100" height="80" />
@@ -634,7 +631,7 @@
         <omgdi:waypoint x="1400" y="560" />
         <omgdi:waypoint x="1445" y="560" />
         <bpmndi:BPMNLabel>
-          <omgdc:Bounds x="2020" y="515" width="19" height="14" />
+          <omgdc:Bounds x="2020" y="515" width="19" height="27" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Flow_15lss0q_di" bpmnElement="Flow_15lss0q">
@@ -712,7 +709,7 @@
         <omgdi:waypoint x="1250" y="898" />
         <omgdi:waypoint x="1285" y="898" />
         <bpmndi:BPMNLabel>
-          <omgdc:Bounds x="1830" y="930" width="19" height="14" />
+          <omgdc:Bounds x="1830" y="930" width="19" height="27" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="BPMNEdge_1w4vlzg" bpmnElement="Flow_062bnga">
