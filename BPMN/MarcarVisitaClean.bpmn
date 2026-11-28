@@ -3,7 +3,7 @@
   <bpmn:collaboration id="Collaboration_080dkx4">
     <bpmn:participant id="Participant_1tsbg2r" name="Familiar" processRef="Process_109d3y5" />
     <bpmn:participant id="Participant_0k2fj9u" name="Sistema Elderly HEalth - Marcar Visita" processRef="Process_0tzodm3" />
-    <bpmn:participant id="Participant_13r13bs" name="Enfermeiro" processRef="Process_0pxpydc" />
+    <bpmn:participant id="Participant_13r13bs" name="Funcionario" processRef="Process_0pxpydc" />
     <bpmn:messageFlow id="Flow_1vifgho" sourceRef="Participant_1tsbg2r" targetRef="Event_0e6i1g5" />
     <bpmn:messageFlow id="Flow_1hc3tfy" sourceRef="Event_121ywz6" targetRef="Participant_1tsbg2r" />
     <bpmn:messageFlow id="Flow_1attggo" sourceRef="Event_121ywz6" targetRef="Participant_13r13bs" />
@@ -232,6 +232,11 @@
         <dc:Bounds x="160" y="80" width="990" height="90" />
         <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="DataInputAssociation_0ik0mb5_di" bpmnElement="DataInputAssociation_0ik0mb5">
+        <di:waypoint x="330" y="490" />
+        <di:waypoint x="310" y="490" />
+        <di:waypoint x="310" y="450" />
+      </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="DataOutputAssociation_0imm132_di" bpmnElement="DataOutputAssociation_0imm132">
         <di:waypoint x="980" y="370" />
         <di:waypoint x="980" y="345" />
@@ -259,11 +264,6 @@
       <bpmndi:BPMNEdge id="Flow_13adc23_di" bpmnElement="Flow_13adc23">
         <di:waypoint x="950" y="480" />
         <di:waypoint x="950" y="260" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="DataInputAssociation_0ik0mb5_di" bpmnElement="DataInputAssociation_0ik0mb5">
-        <di:waypoint x="330" y="490" />
-        <di:waypoint x="310" y="490" />
-        <di:waypoint x="310" y="450" />
       </bpmndi:BPMNEdge>
     </bpmndi:BPMNPlane>
   </bpmndi:BPMNDiagram>
