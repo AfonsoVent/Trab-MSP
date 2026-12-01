@@ -1,0 +1,165 @@
+{
+  "id": "h6o6qe0aqwf7qud9pw2m5f8r",
+  "name": "Corte de Gás",
+  "timestamp": "2026-11-28T21:36:55.813Z",
+  "features": {
+    "xc5o6xskufuznu3c8nboqekj": {
+      "name": "Corte de Gás",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "gwxj46ztfub334ipgt6yn29q": {
+      "name": "Deteção de Fogão Ligado",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "ivr7fh9shc2x0v8daggploa3": {
+      "name": "Controlo de Utilização",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "uvw4mysnm6ja7ycst0kqw31w": {
+      "name": "Corte Automático",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "f9tyn32g264djij0irr46co2": {
+      "name": "Sensor do Fogão",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "uwmeg4o0b6vhkvzj50791qn5": {
+      "name": "Detetor de Utensílio",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "nx7wv5766hvvpuohqzqi49gh": {
+      "name": "Temporizador 30 min",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "s4shylrcc3qfbi5w7al8ruuw": {
+      "name": "Desligar Manual pelo Idoso",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "np4k6wpm5ovvcbbqpx77pxk1": {
+      "name": "Desligar Fogão",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "gxioqantqzufnw1dtr6h7twu": {
+      "name": "Alarme ",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "m8z681lwgle7w884pgr5ekrn": {
+      "name": "Notificação de Segurança",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "hrna52vjqy5hesxcou1mrkpr": {
+      "name": "Trigger de Corte Automático",
+      "optional": false,
+      "type": "XOR",
+      "note": ""
+    },
+    "fzmr5rpn2o6te0n4jrf2flec": {
+      "name": "Registar Incidente",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "w6dxeblwpy9ycaqk3hsd482b": {
+      "name": "Fim do Temporizador",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "hknmfb5zh5khv1q0dkf9gww1": {
+      "name": "Utensílio Não Detetado",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    }
+  },
+  "tree": {
+    "id": "xc5o6xskufuznu3c8nboqekj",
+    "children": [
+      {
+        "id": "gwxj46ztfub334ipgt6yn29q",
+        "children": [
+          {
+            "id": "f9tyn32g264djij0irr46co2"
+          },
+          {
+            "id": "uwmeg4o0b6vhkvzj50791qn5"
+          }
+        ]
+      },
+      {
+        "id": "ivr7fh9shc2x0v8daggploa3",
+        "children": [
+          {
+            "id": "nx7wv5766hvvpuohqzqi49gh"
+          },
+          {
+            "id": "s4shylrcc3qfbi5w7al8ruuw"
+          }
+        ]
+      },
+      {
+        "id": "uvw4mysnm6ja7ycst0kqw31w",
+        "children": [
+          {
+            "id": "np4k6wpm5ovvcbbqpx77pxk1"
+          },
+          {
+            "id": "gxioqantqzufnw1dtr6h7twu"
+          },
+          {
+            "id": "m8z681lwgle7w884pgr5ekrn"
+          },
+          {
+            "id": "hrna52vjqy5hesxcou1mrkpr",
+            "children": [
+              {
+                "id": "w6dxeblwpy9ycaqk3hsd482b"
+              },
+              {
+                "id": "hknmfb5zh5khv1q0dkf9gww1"
+              }
+            ]
+          },
+          {
+            "id": "fzmr5rpn2o6te0n4jrf2flec"
+          }
+        ]
+      }
+    ]
+  },
+  "constraints": {},
+  "conjectures": {},
+  "checks": {
+    "CONSISTENCY": null,
+    "CONJECTURES": null,
+    "COMMONFEATURES": null,
+    "UNIQUEFEATURES": null,
+    "DEADFEATURES": null,
+    "ATOMICSETS": null,
+    "POSSIBLECONFIGURATIONS": null,
+    "COMMONALITIES": null
+  },
+  "configurations": {}
+}

@@ -1,0 +1,201 @@
+{
+  "id": "cjyu3qbsmfwjcdin9p38foty",
+  "name": "Truck (cloned)",
+  "timestamp": "2026-11-28T15:24:18.572Z",
+  "features": {
+    "truck": {
+      "name": "Registar idoso",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "hrn68h6fnu491xfkpcxw1dcd": {
+      "name": "Canal de Registo",
+      "optional": false,
+      "type": "OR",
+      "note": ""
+    },
+    "iqe359wduyi4xx1ydstpopf9": {
+      "name": "Dados Pessoais do Idoso",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "l1qqlm4czjmdrf9e71qcl0h9": {
+      "name": "Contacto de Emergência",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "f3p1em7wpabamld7nafw412c": {
+      "name": "Preferências",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "r3khg9a9wxy09b15wktcekpe": {
+      "name": "Familiar",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "prbrjkrh2yje7vz08x5d5d71": {
+      "name": "Online",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "n43rlnolzb1vrvdat06v74a2": {
+      "name": "Recepcionista",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "orlopxaen5xaigb6x0xj9fno": {
+      "name": "Nome",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "z8jzaz8j6t2bt6s5ekbiehuj": {
+      "name": "NIF",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "j3vr8gl6sm60h1dlm0mnzv9i": {
+      "name": "Data de Nascimento",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "crn8bcxadkf0tgx745s9c43p": {
+      "name": "Nº Quarto",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "qgq7j1vfr2m9jfcxco12q1nn": {
+      "name": "Informação Médica",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "ebwj3xxcq1jfkkxygdy4u1q0": {
+      "name": "Nome",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "ck7gw7y4si0klsxb6kuh6f15": {
+      "name": "Telefone",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "qtfbvbr3iqt0s5osv6mfo4eg": {
+      "name": "Parentesco",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "kn05s8h4db6l4jcc85w8qc85": {
+      "name": "Dieta",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "cob5fc0qdu6ocs9zmjj66yab": {
+      "name": "Alergias",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "aavlyx060pmwvh4pi7dwao1b": {
+      "name": "Observações",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    }
+  },
+  "tree": {
+    "id": "truck",
+    "children": [
+      {
+        "id": "hrn68h6fnu491xfkpcxw1dcd",
+        "children": [
+          {
+            "id": "r3khg9a9wxy09b15wktcekpe"
+          },
+          {
+            "id": "prbrjkrh2yje7vz08x5d5d71"
+          },
+          {
+            "id": "n43rlnolzb1vrvdat06v74a2"
+          }
+        ]
+      },
+      {
+        "id": "iqe359wduyi4xx1ydstpopf9",
+        "children": [
+          {
+            "id": "orlopxaen5xaigb6x0xj9fno"
+          },
+          {
+            "id": "z8jzaz8j6t2bt6s5ekbiehuj"
+          },
+          {
+            "id": "j3vr8gl6sm60h1dlm0mnzv9i"
+          },
+          {
+            "id": "crn8bcxadkf0tgx745s9c43p"
+          },
+          {
+            "id": "qgq7j1vfr2m9jfcxco12q1nn"
+          }
+        ]
+      },
+      {
+        "id": "l1qqlm4czjmdrf9e71qcl0h9",
+        "children": [
+          {
+            "id": "ebwj3xxcq1jfkkxygdy4u1q0"
+          },
+          {
+            "id": "ck7gw7y4si0klsxb6kuh6f15"
+          },
+          {
+            "id": "qtfbvbr3iqt0s5osv6mfo4eg"
+          }
+        ]
+      },
+      {
+        "id": "f3p1em7wpabamld7nafw412c",
+        "children": [
+          {
+            "id": "kn05s8h4db6l4jcc85w8qc85"
+          },
+          {
+            "id": "cob5fc0qdu6ocs9zmjj66yab"
+          },
+          {
+            "id": "aavlyx060pmwvh4pi7dwao1b"
+          }
+        ]
+      }
+    ]
+  },
+  "constraints": {},
+  "conjectures": {},
+  "checks": {
+    "CONSISTENCY": null,
+    "CONJECTURES": null,
+    "COMMONFEATURES": null,
+    "UNIQUEFEATURES": null,
+    "DEADFEATURES": null,
+    "ATOMICSETS": null,
+    "POSSIBLECONFIGURATIONS": null,
+    "COMMONALITIES": null
+  },
+  "configurations": {}
+}

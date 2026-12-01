@@ -1,0 +1,217 @@
+{
+  "id": "r6ma2t0borr3ruk39gtk1t7f",
+  "name": "Analisar Pressão Arterial",
+  "timestamp": "2026-11-28T17:59:56.769Z",
+  "features": {
+    "ecxdswu13ev2drd43bivn98d": {
+      "name": "Analisar Pressão Arterial",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "n09egwhja02np4bq98s6c5rx": {
+      "name": "Recolha de Medição",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "sbujbt1ie2t835izs12v8jsa": {
+      "name": "Base de Dados das Medições",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "uuefaypv0mavw5d0x5e4nde7": {
+      "name": "Classificação de Medições",
+      "optional": false,
+      "type": "XOR",
+      "note": ""
+    },
+    "til19uqg2k4ngksj46n9vjiz": {
+      "name": "Resposta",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "g2ongs3wr9mpcmvf4db6dqmw": {
+      "name": "Dispositivo de Medição",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "lulzprtf5h8pi322xloio908": {
+      "name": "Valores da Tensão",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "puqhrow3vmpoehbfvhmksw32": {
+      "name": "Medição Periódica Automática",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "kvab4xbv1hftjkj5pgo645j4": {
+      "name": "Saudável",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "a4yi7ip7p7jh4ly165w6bnsu": {
+      "name": "Não Grave",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "svygjhvz2uynzwi4de7d6rs4": {
+      "name": "Grave",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "u1y5h94uvt5jydvg0fw2481y": {
+      "name": "Notificar Idoso",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "fmcnuv9oo8eb6l5ux71pqgcr": {
+      "name": "Recomendações e Cuidados",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "vqmve25bcx5ppma9o3845jm6": {
+      "name": "Notificar Enfermeiro",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "pwtegyjm9zsdc3h0jgrxjyeb": {
+      "name": "Registar Incidente",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    }
+  },
+  "tree": {
+    "id": "ecxdswu13ev2drd43bivn98d",
+    "children": [
+      {
+        "id": "n09egwhja02np4bq98s6c5rx",
+        "children": [
+          {
+            "id": "g2ongs3wr9mpcmvf4db6dqmw"
+          },
+          {
+            "id": "lulzprtf5h8pi322xloio908"
+          },
+          {
+            "id": "puqhrow3vmpoehbfvhmksw32"
+          }
+        ]
+      },
+      {
+        "id": "sbujbt1ie2t835izs12v8jsa"
+      },
+      {
+        "id": "uuefaypv0mavw5d0x5e4nde7",
+        "children": [
+          {
+            "id": "kvab4xbv1hftjkj5pgo645j4"
+          },
+          {
+            "id": "a4yi7ip7p7jh4ly165w6bnsu"
+          },
+          {
+            "id": "svygjhvz2uynzwi4de7d6rs4"
+          }
+        ]
+      },
+      {
+        "id": "til19uqg2k4ngksj46n9vjiz",
+        "children": [
+          {
+            "id": "u1y5h94uvt5jydvg0fw2481y"
+          },
+          {
+            "id": "fmcnuv9oo8eb6l5ux71pqgcr"
+          },
+          {
+            "id": "vqmve25bcx5ppma9o3845jm6",
+            "children": [
+              {
+                "id": "pwtegyjm9zsdc3h0jgrxjyeb"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "constraints": {
+    "ao944l2zisrl7a0d9ma8c2j9": {
+      "type": "ImpliesTerm",
+      "operands": [
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "fmcnuv9oo8eb6l5ux71pqgcr"
+          ]
+        },
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "svygjhvz2uynzwi4de7d6rs4"
+          ]
+        }
+      ]
+    },
+    "bovymhwxvtddzw9hhf07fw9n": {
+      "type": "ImpliesTerm",
+      "operands": [
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "fmcnuv9oo8eb6l5ux71pqgcr"
+          ]
+        },
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "a4yi7ip7p7jh4ly165w6bnsu"
+          ]
+        }
+      ]
+    },
+    "au316c34cgrboqraf3a1htze": {
+      "type": "ImpliesTerm",
+      "operands": [
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "vqmve25bcx5ppma9o3845jm6"
+          ]
+        },
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "svygjhvz2uynzwi4de7d6rs4"
+          ]
+        }
+      ]
+    }
+  },
+  "conjectures": {},
+  "checks": {
+    "CONSISTENCY": null,
+    "CONJECTURES": null,
+    "COMMONFEATURES": null,
+    "UNIQUEFEATURES": null,
+    "DEADFEATURES": null,
+    "ATOMICSETS": null,
+    "POSSIBLECONFIGURATIONS": null,
+    "COMMONALITIES": null
+  },
+  "configurations": {}
+}

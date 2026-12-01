@@ -1,0 +1,172 @@
+{
+  "id": "m1zl3rq7ks8l87z1ah2lz6iw",
+  "name": "AdicionarContactoFamília",
+  "timestamp": "2026-11-28T16:52:41.260Z",
+  "features": {
+    "c3f1407fc0kt8lbf3jkx09c8": {
+      "name": "AdicionarContactoFamília",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "s28qt0f9nk16apnnjjcxmkru": {
+      "name": "Pedido de Contacto",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "vq8wsrmzzu9qv87mk0aglmuz": {
+      "name": "Validação de Contacto",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "wnj53468s1es0xwad27aa4bf": {
+      "name": "Base de Dados de Contactos Familiares",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "vzzyesdovqkf9rtmkmoiy2tc": {
+      "name": "ID do Idoso",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "scnhmyh15fd7rclv5dc5hw86": {
+      "name": "Dados de Familiar",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "tyj9qttkg175hhc62r2lwbng": {
+      "name": "Acompanhamento de estado",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "l976jia7x2zvbv47h9orlgiw": {
+      "name": "Formato Número de Telefone",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "fpsl2abo97g2l6bzouf8mqbw": {
+      "name": "Formato Email",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "u3t07mihz7anb7d81zpx6a73": {
+      "name": "Confirmação Utilizador",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "gmbs6ow80zgdt5eqsdz05ows": {
+      "name": "Nome",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "vpbrplsx91dg4knm8htijljf": {
+      "name": "Telefone",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "p8sqvdvsyzg8m8l68q1bflfh": {
+      "name": "Email",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "n7xbk3wxsh7yqhlqdpwpe5j3": {
+      "name": "Parentesco",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    }
+  },
+  "tree": {
+    "id": "c3f1407fc0kt8lbf3jkx09c8",
+    "children": [
+      {
+        "id": "s28qt0f9nk16apnnjjcxmkru",
+        "children": [
+          {
+            "id": "vzzyesdovqkf9rtmkmoiy2tc"
+          },
+          {
+            "id": "scnhmyh15fd7rclv5dc5hw86",
+            "children": [
+              {
+                "id": "gmbs6ow80zgdt5eqsdz05ows"
+              },
+              {
+                "id": "vpbrplsx91dg4knm8htijljf"
+              },
+              {
+                "id": "p8sqvdvsyzg8m8l68q1bflfh"
+              },
+              {
+                "id": "n7xbk3wxsh7yqhlqdpwpe5j3"
+              }
+            ]
+          },
+          {
+            "id": "tyj9qttkg175hhc62r2lwbng"
+          }
+        ]
+      },
+      {
+        "id": "vq8wsrmzzu9qv87mk0aglmuz",
+        "children": [
+          {
+            "id": "l976jia7x2zvbv47h9orlgiw"
+          },
+          {
+            "id": "fpsl2abo97g2l6bzouf8mqbw"
+          },
+          {
+            "id": "u3t07mihz7anb7d81zpx6a73"
+          }
+        ]
+      },
+      {
+        "id": "wnj53468s1es0xwad27aa4bf"
+      }
+    ]
+  },
+  "constraints": {
+    "lac9dln35soh173maj2v4596": {
+      "type": "ImpliesTerm",
+      "operands": [
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "fpsl2abo97g2l6bzouf8mqbw"
+          ]
+        },
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "p8sqvdvsyzg8m8l68q1bflfh"
+          ]
+        }
+      ]
+    }
+  },
+  "conjectures": {},
+  "checks": {
+    "CONSISTENCY": null,
+    "CONJECTURES": null,
+    "COMMONFEATURES": null,
+    "UNIQUEFEATURES": null,
+    "DEADFEATURES": null,
+    "ATOMICSETS": null,
+    "POSSIBLECONFIGURATIONS": null,
+    "COMMONALITIES": null
+  },
+  "configurations": {}
+}
