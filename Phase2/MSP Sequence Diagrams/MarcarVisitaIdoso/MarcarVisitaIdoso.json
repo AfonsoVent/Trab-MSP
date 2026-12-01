@@ -1,0 +1,276 @@
+{
+  "version": "32.7.9",
+  "pages": [
+    {
+      "id": "fjQoHKvb2sPRyD529rBU",
+      "name": "Página-1",
+      "cells": [
+        {
+          "id": "1",
+          "type": "layer"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-1",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-2",
+          "type": "node",
+          "parent": "1"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-3",
+          "type": "node",
+          "parent": "1",
+          "label": "Familiar",
+          "html": "<font style=\"font-size: 11px;\">Familiar</font>"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-4",
+          "type": "node",
+          "parent": "1",
+          "label": ":InterfaceVisita"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-5",
+          "type": "edge",
+          "parent": "1",
+          "target": "4CpwEdRotIbTH6idhSd0-4"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-6",
+          "type": "node",
+          "parent": "4CpwEdRotIbTH6idhSd0-5",
+          "label": "marcarVisita(idIdoso)"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-7",
+          "type": "node",
+          "parent": "1",
+          "label": ":ControloDeVisitas"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-8",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-9",
+          "type": "node",
+          "parent": "4CpwEdRotIbTH6idhSd0-8",
+          "label": "fazerMarcação(idFamiliar, idIdoso)"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-10",
+          "type": "node",
+          "parent": "1",
+          "label": ":Base de Dados de Contactos Familiares"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-11",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-13",
+          "type": "node",
+          "parent": "4CpwEdRotIbTH6idhSd0-11",
+          "label": "verificarFamiliar(idFamiliar, idIdoso)"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-14",
+          "type": "edge",
+          "parent": "1",
+          "source": "4CpwEdRotIbTH6idhSd0-10",
+          "target": "4CpwEdRotIbTH6idhSd0-7",
+          "label": "resposta"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-15",
+          "type": "node",
+          "parent": "1",
+          "label": "alt"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-16",
+          "type": "node",
+          "parent": "1",
+          "label": ":HoráriosVisitas"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-17",
+          "type": "node",
+          "parent": "1",
+          "label": "[[não pertence à família]]"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-18",
+          "type": "edge",
+          "parent": "1",
+          "source": "4CpwEdRotIbTH6idhSd0-7",
+          "target": "4CpwEdRotIbTH6idhSd0-4"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-19",
+          "type": "node",
+          "parent": "4CpwEdRotIbTH6idhSd0-18",
+          "label": "visitaNegada()"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-20",
+          "type": "edge",
+          "parent": "1",
+          "source": "4CpwEdRotIbTH6idhSd0-4",
+          "label": "Notificar Visita Negada"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-21",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-22",
+          "type": "node",
+          "parent": "1",
+          "label": "[[pertence à família]]"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-23",
+          "type": "edge",
+          "parent": "1",
+          "source": "4CpwEdRotIbTH6idhSd0-7",
+          "target": "4CpwEdRotIbTH6idhSd0-4",
+          "label": "fazerPedidoHorário()"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-24",
+          "type": "edge",
+          "parent": "1",
+          "source": "4CpwEdRotIbTH6idhSd0-4",
+          "label": "Notificar Pedido de Horário"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-25",
+          "type": "edge",
+          "parent": "1",
+          "target": "4CpwEdRotIbTH6idhSd0-4"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-26",
+          "type": "node",
+          "parent": "4CpwEdRotIbTH6idhSd0-25",
+          "label": "submeterHorário(dataHora)"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-27",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-28",
+          "type": "node",
+          "parent": "4CpwEdRotIbTH6idhSd0-27",
+          "label": "validarHorário(dataHora, idIdoso)"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-30",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-31",
+          "type": "node",
+          "parent": "4CpwEdRotIbTH6idhSd0-30",
+          "label": "obterVisitas(dataHora, idIdoso)"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-32",
+          "type": "edge",
+          "parent": "1",
+          "source": "4CpwEdRotIbTH6idhSd0-16",
+          "target": "4CpwEdRotIbTH6idhSd0-7"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-33",
+          "type": "node",
+          "parent": "4CpwEdRotIbTH6idhSd0-32",
+          "label": "Visitas Existentes"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-34",
+          "type": "node",
+          "parent": "1",
+          "label": "alt"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-35",
+          "type": "node",
+          "parent": "1",
+          "label": "[[horário inválido]]"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-36",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-37",
+          "type": "node",
+          "parent": "4CpwEdRotIbTH6idhSd0-36",
+          "label": "registarVisita(dataHora, idIdoso, idFamiliar)"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-38",
+          "type": "edge",
+          "parent": "1",
+          "source": "4CpwEdRotIbTH6idhSd0-16",
+          "target": "4CpwEdRotIbTH6idhSd0-7",
+          "label": "ok"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-40",
+          "type": "edge",
+          "parent": "1",
+          "source": "4CpwEdRotIbTH6idhSd0-7",
+          "target": "4CpwEdRotIbTH6idhSd0-4",
+          "label": "visitaMarcada()"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-41",
+          "type": "edge",
+          "parent": "1",
+          "label": "Notificar Visita Marcada"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-42",
+          "type": "edge",
+          "parent": "1",
+          "source": "4CpwEdRotIbTH6idhSd0-34",
+          "target": "4CpwEdRotIbTH6idhSd0-34"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-43",
+          "type": "node",
+          "parent": "1",
+          "label": "[[horário válido]]"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-45",
+          "type": "edge",
+          "parent": "1",
+          "source": "4CpwEdRotIbTH6idhSd0-7",
+          "target": "4CpwEdRotIbTH6idhSd0-4",
+          "label": "horárioInválido()"
+        },
+        {
+          "id": "4CpwEdRotIbTH6idhSd0-46",
+          "type": "edge",
+          "parent": "1",
+          "source": "4CpwEdRotIbTH6idhSd0-4",
+          "label": "Notificar Visita Fracassada"
+        }
+      ]
+    }
+  ]
+}

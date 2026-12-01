@@ -1,0 +1,218 @@
+{
+  "version": "32.7.9",
+  "pages": [
+    {
+      "id": "fjQoHKvb2sPRyD529rBU",
+      "name": "Página-1",
+      "cells": [
+        {
+          "id": "1",
+          "type": "layer"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-1",
+          "type": "node",
+          "parent": "1",
+          "label": "Administrador"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-2",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-3",
+          "type": "node",
+          "parent": "1",
+          "label": ":GestãoTurnos"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-4",
+          "type": "node",
+          "parent": "1",
+          "label": ":Turno"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-5",
+          "type": "node",
+          "parent": "1",
+          "label": ":Base de Dados de Turnos"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-7",
+          "type": "node",
+          "parent": "1",
+          "label": "Funcionário"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-8",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-9",
+          "type": "edge",
+          "parent": "1",
+          "target": "kUSXMMZouqn2Abbojvx1-3"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-10",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-9",
+          "label": "iniciarInscriçãoHorário(idFuncionario)"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-11",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-12",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-11",
+          "label": "obterTurnosAtuais()"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-13",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-5",
+          "target": "kUSXMMZouqn2Abbojvx1-3",
+          "label": "listaTurnosAtuais"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-14",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-3",
+          "label": "mostrarTurnosAtuais()"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-15",
+          "type": "edge",
+          "parent": "1",
+          "target": "kUSXMMZouqn2Abbojvx1-3"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-16",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-15",
+          "label": "submeterProposta(cargaHoraria)"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-17",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-18",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-17",
+          "label": "validar(cargaHoraria, listaTurnosAtuais)"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-19",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-4",
+          "target": "kUSXMMZouqn2Abbojvx1-3",
+          "label": "resultadoValidação"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-21",
+          "type": "node",
+          "parent": "1",
+          "label": "alt"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-22",
+          "type": "node",
+          "parent": "1",
+          "label": "[proposta válida]",
+          "html": "<font style=\"font-size: 14px;\">[proposta válida]</font>"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-23",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-24",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-23",
+          "label": "criarTurno(idFuncionario, caragaHoraria)"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-25",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-26",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-25",
+          "label": "guardarTurno(turno)"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-27",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-5",
+          "target": "kUSXMMZouqn2Abbojvx1-4"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-28",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-27",
+          "label": "ok"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-29",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-4",
+          "target": "kUSXMMZouqn2Abbojvx1-3",
+          "label": "turno"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-30",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-31",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-30",
+          "label": "notificarNovoTurno(turno)"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-33",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-3",
+          "label": "confirmar turno enviado"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-35",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-36",
+          "type": "node",
+          "parent": "1",
+          "label": "[proposta inválida]",
+          "html": "<font style=\"font-size: 14px;\">[proposta inválida]</font>"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-38",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-3",
+          "label": "NotificarMotivoFalha()",
+          "html": "<font style=\"font-size: 12px;\">NotificarMotivoFalha()</font>"
+        }
+      ]
+    }
+  ]
+}

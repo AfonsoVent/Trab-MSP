@@ -1,0 +1,349 @@
+{
+  "version": "32.7.9",
+  "pages": [
+    {
+      "id": "fjQoHKvb2sPRyD529rBU",
+      "name": "Página-1",
+      "cells": [
+        {
+          "id": "1",
+          "type": "layer"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-39",
+          "type": "node",
+          "parent": "1",
+          "label": "Utilizador"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-40",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-41",
+          "type": "node",
+          "parent": "1",
+          "label": ":InterfaceMissa"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-43",
+          "type": "node",
+          "parent": "1",
+          "label": ":ControladorMissa"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-44",
+          "type": "node",
+          "parent": "1",
+          "label": ":Base de Dados da Missa"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-45",
+          "type": "edge",
+          "parent": "1",
+          "target": "kUSXMMZouqn2Abbojvx1-41"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-46",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-45",
+          "label": "inscreverNaMissa()"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-47",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-48",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-47",
+          "label": "pedirMissasPlaneadas()"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-49",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-50",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-49",
+          "label": "consultarMissasPlaneadas()"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-51",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-44",
+          "target": "kUSXMMZouqn2Abbojvx1-43",
+          "label": "listaMissas"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-52",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-43",
+          "label": "listaMissas"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-53",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-41",
+          "label": "mostrarMissas()"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-54",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-55",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-54",
+          "label": "escolherMissa(idMissa)"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-56",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-57",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-56",
+          "label": "validarPedido(idMissa, idUtilizador)"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-58",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-59",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-58",
+          "label": "obterVagas(idMissa)"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-60",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-44",
+          "target": "kUSXMMZouqn2Abbojvx1-43",
+          "label": "nVagas"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-61",
+          "type": "node",
+          "parent": "1",
+          "label": "alt"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-62",
+          "type": "node",
+          "parent": "1",
+          "label": "[nVagas == 0]"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-63",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-43",
+          "target": "kUSXMMZouqn2Abbojvx1-41",
+          "label": "capacidadeCheia()"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-64",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-41",
+          "label": "Notificar Capacidade Cheia"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-65",
+          "type": "node",
+          "parent": "1",
+          "label": "Não Inscrito"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-66",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-67",
+          "type": "node",
+          "parent": "1",
+          "label": "[nVagas == 1]"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-68",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-69",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-68",
+          "label": "registarReserva(idMissa, idUtilizador)"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-70",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-44",
+          "target": "kUSXMMZouqn2Abbojvx1-43",
+          "label": "reservaConfirmada"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-71",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-43",
+          "target": "kUSXMMZouqn2Abbojvx1-41",
+          "label": "inscritoComSucesso()"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-72",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-41",
+          "label": "Notificar Inscrição na Missa"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-74",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-75",
+          "type": "node",
+          "parent": "1",
+          "label": "[nVagas &gt; 1]"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-76",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-77",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-76",
+          "label": "registarReserva(idMissa, idUtilizador)"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-78",
+          "type": "edge",
+          "parent": "1",
+          "label": "reservaConfirmada"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-79",
+          "type": "edge",
+          "parent": "1",
+          "label": "perguntarConvidados()"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-80",
+          "type": "edge",
+          "parent": "1",
+          "label": "Questionar por Convidados"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-81",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-82",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-81",
+          "label": "indicarConvidados(nConvidados)"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-83",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-84",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-83",
+          "label": "validarQuantidade(idMissa, nConvidados)"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-88",
+          "type": "node",
+          "parent": "1",
+          "label": "alt"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-90",
+          "type": "node",
+          "parent": "1",
+          "label": "[nConvidados &lt;= nVagas -1]"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-92",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-93",
+          "type": "node",
+          "parent": "kUSXMMZouqn2Abbojvx1-92",
+          "label": "registarConvidados(idMissa, nConvidados)"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-94",
+          "type": "edge",
+          "parent": "1",
+          "source": "kUSXMMZouqn2Abbojvx1-44",
+          "target": "kUSXMMZouqn2Abbojvx1-43",
+          "label": "reservaConfirmada"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-95",
+          "type": "edge",
+          "parent": "1",
+          "target": "kUSXMMZouqn2Abbojvx1-41",
+          "label": "todosInscritos()"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-96",
+          "type": "edge",
+          "parent": "1",
+          "label": "Notificar Inscrição na Missa"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-97",
+          "type": "edge",
+          "parent": "1"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-98",
+          "type": "node",
+          "parent": "1",
+          "label": "[espaço insuficiente]"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-99",
+          "type": "edge",
+          "parent": "1",
+          "target": "kUSXMMZouqn2Abbojvx1-41",
+          "label": "convidadosNaoInscritos()"
+        },
+        {
+          "id": "kUSXMMZouqn2Abbojvx1-100",
+          "type": "edge",
+          "parent": "1",
+          "label": "Notificar Falha na Inscrição"
+        }
+      ]
+    }
+  ]
+}
