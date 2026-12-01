@@ -1,355 +1,110 @@
 {
-  "id": "zimtlt1s1191mfzyxn85qupv",
+  "id": "qztnd0e68t4f67u5uvxle9lq",
   "name": "Refeição Especial",
   "timestamp": "2026-12-01T18:00:00.000Z",
   "features": {
-    "qztnd0e68t4f67u5uvxle9lq": {
+    "gxw3394tmk0j5aw70clftx8q": {
       "name": "Refeição Especial",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "q7ygnb3pn167i6nr5i9uxz88": {
-      "name": "Pedido de Refeição",
+    "egb8ntczy87k6gfjyv9qtcmk": {
+      "name": "Pedido",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "gj9jjidcrtlir8wi3kldlj05": {
-      "name": "Requerente",
-      "optional": false,
-      "type": "XOR",
-      "note": ""
-    },
-    "rbto6x8f30juj6c4adgwqvbk": {
-      "name": "Idoso",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "qmf11mkpo5nxk8113xnt294f": {
-      "name": "Familiar",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "gmhfwkhln1m1b9jrsxza473r": {
-      "name": "ID do Idoso",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "l5igj9ow3yd9uqf33w877grs": {
-      "name": "Formulário",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "bfce72gy348bjuibgzfk8qbc": {
+    "js8swiyma41w8k7blu8jkbh6": {
       "name": "Restrições Alimentares",
-      "optional": true,
-      "type": "OR",
-      "note": ""
-    },
-    "xe7hvjt4pu3pzp6u0c5pl2mh": {
-      "name": "Sem Glúten",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "s4y47b5nyc73isp7ur1bw7k7": {
-      "name": "Sem Lactose",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "dxne9k3zhg0zapmdqk7rxfqk": {
-      "name": "Sem Sal",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "bn9h29cw36cm4dsfkernasc4": {
-      "name": "Diabética",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "ie8k978p5d8wo8z3fpca0y9f": {
-      "name": "Vegetariana",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "olkpk9m6vzrk3fbwei7p4jul": {
-      "name": "Pastosa",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "p9hiayf50v6wfbqphyptlt8a": {
+    "vaxextn8jpigu5geyqthw45h": {
       "name": "Alergias",
       "optional": true,
       "type": "FEATURE",
       "note": ""
     },
-    "avl3gp4k64heia7tj0qb2sjy": {
-      "name": "Refeições",
-      "optional": false,
-      "type": "OR",
-      "note": ""
-    },
-    "ua2hgou2eyr22tq204sukg9b": {
-      "name": "Pequeno-almoço",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "gnszoukgoyiv8zn9t88yqw2p": {
-      "name": "Almoço",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "f6tcmtk1i2y5dtc6v9t0o86s": {
-      "name": "Lanche",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "z6wwy7oa071yxp9ywbgpnl5z": {
-      "name": "Jantar",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "pk16mxb8fghnzh3w7g0putag": {
-      "name": "Período",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "cvj30ggm95vlhfwpj23g91if": {
-      "name": "Observações",
-      "optional": true,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "a31e25d24wgd0l1eq87p1gwk": {
-      "name": "Validação do Formulário",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "ajtq1goxe0fqu1to7l70qc9q": {
+    "r7pw3wfef5tqoku169vu5zul": {
       "name": "Aprovação do Enfermeiro",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "q3s0qn2kw7tqthpamvuhvz13": {
-      "name": "Decisão",
       "optional": false,
       "type": "XOR",
       "note": ""
     },
-    "tygx12uywawywq4ax03cbs88": {
+    "g3oww0ynj2i1rvhur2qj8rov": {
       "name": "Aprovado",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "zdhv1qytqanndeoldx83g87d": {
+    "e9hrs3zzb9v0vg587n1wvdzl": {
       "name": "Rejeitado",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "jig0ohegeyci29bs0x92md0t": {
-      "name": "Motivo da Rejeição",
-      "optional": true,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "er8kzde3042jasgi1mr37jnu": {
-      "name": "Notificações",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "fsbgm3yexzeaxfr9omvqft89": {
-      "name": "Notificar Enfermeiro",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "d8eo39wikjm9qhyq4xmmlx4e": {
+    "ar9qiv044vacohrubn36rxf9": {
       "name": "Notificar Resultado",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "uis8d9wor4ctjr3zgnthq0e4": {
+    "wm8agjvo3nktf079igbr0cl9": {
       "name": "Informar Refeitório",
       "optional": true,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "kstides1fmm8abumbugq570v": {
-      "name": "Base de Dados de Pedidos de Refeição",
-      "optional": false,
       "type": "FEATURE",
       "note": ""
     }
   },
   "tree": {
-    "id": "qztnd0e68t4f67u5uvxle9lq",
+    "id": "gxw3394tmk0j5aw70clftx8q",
     "children": [
       {
-        "id": "q7ygnb3pn167i6nr5i9uxz88",
+        "id": "egb8ntczy87k6gfjyv9qtcmk",
         "children": [
           {
-            "id": "gj9jjidcrtlir8wi3kldlj05",
-            "children": [
-              {
-                "id": "rbto6x8f30juj6c4adgwqvbk"
-              },
-              {
-                "id": "qmf11mkpo5nxk8113xnt294f"
-              }
-            ]
+            "id": "js8swiyma41w8k7blu8jkbh6"
           },
           {
-            "id": "gmhfwkhln1m1b9jrsxza473r"
+            "id": "vaxextn8jpigu5geyqthw45h"
           }
         ]
       },
       {
-        "id": "l5igj9ow3yd9uqf33w877grs",
+        "id": "r7pw3wfef5tqoku169vu5zul",
         "children": [
           {
-            "id": "bfce72gy348bjuibgzfk8qbc",
-            "children": [
-              {
-                "id": "xe7hvjt4pu3pzp6u0c5pl2mh"
-              },
-              {
-                "id": "s4y47b5nyc73isp7ur1bw7k7"
-              },
-              {
-                "id": "dxne9k3zhg0zapmdqk7rxfqk"
-              },
-              {
-                "id": "bn9h29cw36cm4dsfkernasc4"
-              },
-              {
-                "id": "ie8k978p5d8wo8z3fpca0y9f"
-              },
-              {
-                "id": "olkpk9m6vzrk3fbwei7p4jul"
-              }
-            ]
+            "id": "g3oww0ynj2i1rvhur2qj8rov"
           },
           {
-            "id": "p9hiayf50v6wfbqphyptlt8a"
-          },
-          {
-            "id": "avl3gp4k64heia7tj0qb2sjy",
-            "children": [
-              {
-                "id": "ua2hgou2eyr22tq204sukg9b"
-              },
-              {
-                "id": "gnszoukgoyiv8zn9t88yqw2p"
-              },
-              {
-                "id": "f6tcmtk1i2y5dtc6v9t0o86s"
-              },
-              {
-                "id": "z6wwy7oa071yxp9ywbgpnl5z"
-              }
-            ]
-          },
-          {
-            "id": "pk16mxb8fghnzh3w7g0putag"
-          },
-          {
-            "id": "cvj30ggm95vlhfwpj23g91if"
+            "id": "e9hrs3zzb9v0vg587n1wvdzl"
           }
         ]
       },
       {
-        "id": "a31e25d24wgd0l1eq87p1gwk"
+        "id": "ar9qiv044vacohrubn36rxf9"
       },
       {
-        "id": "ajtq1goxe0fqu1to7l70qc9q",
-        "children": [
-          {
-            "id": "q3s0qn2kw7tqthpamvuhvz13",
-            "children": [
-              {
-                "id": "tygx12uywawywq4ax03cbs88"
-              },
-              {
-                "id": "zdhv1qytqanndeoldx83g87d"
-              }
-            ]
-          },
-          {
-            "id": "jig0ohegeyci29bs0x92md0t"
-          }
-        ]
-      },
-      {
-        "id": "er8kzde3042jasgi1mr37jnu",
-        "children": [
-          {
-            "id": "fsbgm3yexzeaxfr9omvqft89"
-          },
-          {
-            "id": "d8eo39wikjm9qhyq4xmmlx4e"
-          },
-          {
-            "id": "uis8d9wor4ctjr3zgnthq0e4"
-          }
-        ]
-      },
-      {
-        "id": "kstides1fmm8abumbugq570v"
+        "id": "wm8agjvo3nktf079igbr0cl9"
       }
     ]
   },
   "constraints": {
-    "rocw551dvxm8q97wz8fb13dc": {
+    "x6o4vvwu4q5uqc5ib4xq3mxr": {
       "type": "ImpliesTerm",
       "operands": [
         {
           "type": "FeatureTerm",
           "operands": [
-            "jig0ohegeyci29bs0x92md0t"
+            "wm8agjvo3nktf079igbr0cl9"
           ]
         },
         {
           "type": "FeatureTerm",
           "operands": [
-            "zdhv1qytqanndeoldx83g87d"
-          ]
-        }
-      ]
-    },
-    "pj4zhwhqhp1onrn3ahc74wlz": {
-      "type": "ImpliesTerm",
-      "operands": [
-        {
-          "type": "FeatureTerm",
-          "operands": [
-            "uis8d9wor4ctjr3zgnthq0e4"
-          ]
-        },
-        {
-          "type": "FeatureTerm",
-          "operands": [
-            "tygx12uywawywq4ax03cbs88"
+            "g3oww0ynj2i1rvhur2qj8rov"
           ]
         }
       ]

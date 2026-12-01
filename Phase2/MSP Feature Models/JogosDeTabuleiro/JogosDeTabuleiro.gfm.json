@@ -1,231 +1,127 @@
 {
-  "id": "s7kop6rnava1hij2xuovt9pq",
+  "id": "q3s0qn2kw7tqthpamvuhvz13",
   "name": "Jogos de Tabuleiro",
   "timestamp": "2026-12-01T18:00:00.000Z",
   "features": {
-    "okfsfxnst2z2iwle8cnnkei1": {
+    "olkpk9m6vzrk3fbwei7p4jul": {
       "name": "Jogos de Tabuleiro",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "wz60kk3fo7mhlr5fxbixjld5": {
+    "p9hiayf50v6wfbqphyptlt8a": {
       "name": "Pedido de Jogo",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "jkvyu56m4g5znsuj1c1quaee": {
-      "name": "Escolher Jogo",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "jxs0c1x8svcb3r7uhs8hahnp": {
-      "name": "ID do Idoso",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "cx1cqb9m36ev0eaedhvsqtye": {
-      "name": "Catálogo de Jogos",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "lgw5wpiedkwscke96dsvpetl": {
-      "name": "Base de Dados de Jogos",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "h5ony2ug07usjr3tq6avr6cy": {
+    "avl3gp4k64heia7tj0qb2sjy": {
       "name": "Estado do Jogo",
       "optional": false,
       "type": "XOR",
       "note": ""
     },
-    "lx7w1iul8ru1e70nqbwzfnx5": {
+    "ua2hgou2eyr22tq204sukg9b": {
       "name": "Disponível",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "zxb0sk0y8htnpe3frob5r322": {
+    "gnszoukgoyiv8zn9t88yqw2p": {
       "name": "Em Uso",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "mm97ze8atre71eoqc1u1ogrm": {
+    "f6tcmtk1i2y5dtc6v9t0o86s": {
       "name": "Não Existe",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "sxrzh6d2wy28h5jryzsekjal": {
+    "z6wwy7oa071yxp9ywbgpnl5z": {
       "name": "Reserva",
       "optional": true,
       "type": "FEATURE",
       "note": ""
     },
-    "qr9viv9bkx328e5y7656qzh5": {
-      "name": "Reservar Jogo",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "t38wu5v01axxs7m05d8856vm": {
-      "name": "Confirmar Reserva",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "czlqt73e52q7m0rcmiaef2ki": {
-      "name": "Devolução",
-      "optional": true,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "tdnu3vcu7c4536vtw4fbhyln": {
+    "pk16mxb8fghnzh3w7g0putag": {
       "name": "Lista de Desejos",
       "optional": true,
       "type": "FEATURE",
       "note": ""
     },
-    "x7mi2f4ruhrnuhhun562mzz4": {
-      "name": "Pedido de Adição ao Catálogo",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "yt4et3miofkrxi954hol2rqa": {
+    "cvj30ggm95vlhfwpj23g91if": {
       "name": "Notificar Administrador",
       "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "joc0rl7ktnhtnmvf6n6gsv4s": {
-      "name": "Notificar Jogo em Uso",
-      "optional": true,
       "type": "FEATURE",
       "note": ""
     }
   },
   "tree": {
-    "id": "okfsfxnst2z2iwle8cnnkei1",
+    "id": "olkpk9m6vzrk3fbwei7p4jul",
     "children": [
       {
-        "id": "wz60kk3fo7mhlr5fxbixjld5",
+        "id": "p9hiayf50v6wfbqphyptlt8a"
+      },
+      {
+        "id": "avl3gp4k64heia7tj0qb2sjy",
         "children": [
           {
-            "id": "jkvyu56m4g5znsuj1c1quaee"
+            "id": "ua2hgou2eyr22tq204sukg9b"
           },
           {
-            "id": "jxs0c1x8svcb3r7uhs8hahnp"
+            "id": "gnszoukgoyiv8zn9t88yqw2p"
+          },
+          {
+            "id": "f6tcmtk1i2y5dtc6v9t0o86s"
           }
         ]
       },
       {
-        "id": "cx1cqb9m36ev0eaedhvsqtye",
+        "id": "z6wwy7oa071yxp9ywbgpnl5z"
+      },
+      {
+        "id": "pk16mxb8fghnzh3w7g0putag",
         "children": [
           {
-            "id": "lgw5wpiedkwscke96dsvpetl"
+            "id": "cvj30ggm95vlhfwpj23g91if"
           }
         ]
-      },
-      {
-        "id": "h5ony2ug07usjr3tq6avr6cy",
-        "children": [
-          {
-            "id": "lx7w1iul8ru1e70nqbwzfnx5"
-          },
-          {
-            "id": "zxb0sk0y8htnpe3frob5r322"
-          },
-          {
-            "id": "mm97ze8atre71eoqc1u1ogrm"
-          }
-        ]
-      },
-      {
-        "id": "sxrzh6d2wy28h5jryzsekjal",
-        "children": [
-          {
-            "id": "qr9viv9bkx328e5y7656qzh5"
-          },
-          {
-            "id": "t38wu5v01axxs7m05d8856vm"
-          }
-        ]
-      },
-      {
-        "id": "czlqt73e52q7m0rcmiaef2ki"
-      },
-      {
-        "id": "tdnu3vcu7c4536vtw4fbhyln",
-        "children": [
-          {
-            "id": "x7mi2f4ruhrnuhhun562mzz4"
-          },
-          {
-            "id": "yt4et3miofkrxi954hol2rqa"
-          }
-        ]
-      },
-      {
-        "id": "joc0rl7ktnhtnmvf6n6gsv4s"
       }
     ]
   },
   "constraints": {
-    "yseu8yzk4eixjbtjzxefylzv": {
+    "a31e25d24wgd0l1eq87p1gwk": {
       "type": "ImpliesTerm",
       "operands": [
         {
           "type": "FeatureTerm",
           "operands": [
-            "sxrzh6d2wy28h5jryzsekjal"
+            "z6wwy7oa071yxp9ywbgpnl5z"
           ]
         },
         {
           "type": "FeatureTerm",
           "operands": [
-            "lx7w1iul8ru1e70nqbwzfnx5"
+            "ua2hgou2eyr22tq204sukg9b"
           ]
         }
       ]
     },
-    "rpwdl4edxj8zwt1buwf6odbc": {
+    "ajtq1goxe0fqu1to7l70qc9q": {
       "type": "ImpliesTerm",
       "operands": [
         {
           "type": "FeatureTerm",
           "operands": [
-            "tdnu3vcu7c4536vtw4fbhyln"
+            "pk16mxb8fghnzh3w7g0putag"
           ]
         },
         {
           "type": "FeatureTerm",
           "operands": [
-            "mm97ze8atre71eoqc1u1ogrm"
-          ]
-        }
-      ]
-    },
-    "oetyuxv2lknr787odkjzvqc7": {
-      "type": "ImpliesTerm",
-      "operands": [
-        {
-          "type": "FeatureTerm",
-          "operands": [
-            "joc0rl7ktnhtnmvf6n6gsv4s"
-          ]
-        },
-        {
-          "type": "FeatureTerm",
-          "operands": [
-            "zxb0sk0y8htnpe3frob5r322"
+            "f6tcmtk1i2y5dtc6v9t0o86s"
           ]
         }
       ]

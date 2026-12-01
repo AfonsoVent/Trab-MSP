@@ -1,5 +1,5 @@
 {
-  "id": "x6o4vvwu4q5uqc5ib4xq3mxr",
+  "id": "efl9c6qv7udap4do6jzxo9rv",
   "name": "Alta Hospitalar",
   "timestamp": "2026-12-01T18:00:00.000Z",
   "features": {
@@ -28,110 +28,56 @@
       "note": ""
     },
     "o6519csu3g26q2l14er5xgm0": {
-      "name": "Recomendações",
-      "optional": true,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "e2afa28fmphc8rwjau5i8o4i": {
-      "name": "Verificação de Pendências",
+      "name": "Validação",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "t6sf0kit60yj7myagyedwwbb": {
+    "e2afa28fmphc8rwjau5i8o4i": {
       "name": "Pendências Clínicas",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "q4ut2uh53kj7n1v3oe9zcmlc": {
+    "t6sf0kit60yj7myagyedwwbb": {
       "name": "Validação da Administração",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "u8d2m4bi7n7iklyr180fytlw": {
-      "name": "Resultado da Validação",
+    "q4ut2uh53kj7n1v3oe9zcmlc": {
+      "name": "Resultado",
       "optional": false,
       "type": "XOR",
       "note": ""
     },
-    "fq350s3lu742h77rgnoaf3v0": {
+    "u8d2m4bi7n7iklyr180fytlw": {
       "name": "Alta Aprovada",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "rlbwkw98nhr9nsr9igqg1kgd": {
+    "fq350s3lu742h77rgnoaf3v0": {
       "name": "Alta Suspensa",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "ywlg6uresukqqea0q0adgpbt": {
-      "name": "Atividades Pré-Alta",
-      "optional": true,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "dg9wu3czun31hx6qyswd1bsv": {
-      "name": "Confirmação do Enfermeiro",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "jht0ub8vm9dhkhhci7wtb1iw": {
+    "rlbwkw98nhr9nsr9igqg1kgd": {
       "name": "Documento de Alta",
       "optional": true,
       "type": "FEATURE",
       "note": ""
     },
-    "nyyp0oil8b89zqjobbr840qu": {
-      "name": "Criar Documento",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "efl9c6qv7udap4do6jzxo9rv": {
+    "ywlg6uresukqqea0q0adgpbt": {
       "name": "Assinatura do Enfermeiro",
       "optional": false,
       "type": "FEATURE",
       "note": ""
     },
-    "gxw3394tmk0j5aw70clftx8q": {
-      "name": "Arquivo do Caso",
+    "dg9wu3czun31hx6qyswd1bsv": {
+      "name": "Arquivar Caso",
       "optional": true,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "egb8ntczy87k6gfjyv9qtcmk": {
-      "name": "Enviar Receitas e Recomendações",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "js8swiyma41w8k7blu8jkbh6": {
-      "name": "Guardar Histórico",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "vaxextn8jpigu5geyqthw45h": {
-      "name": "Desativar Caso",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "r7pw3wfef5tqoku169vu5zul": {
-      "name": "Notificar Enfermeiro",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "g3oww0ynj2i1rvhur2qj8rov": {
-      "name": "Base de Dados de Idosos",
-      "optional": false,
       "type": "FEATURE",
       "note": ""
     }
@@ -147,123 +93,75 @@
           },
           {
             "id": "w8q9zt964z1msracj375xmq5"
-          },
-          {
-            "id": "o6519csu3g26q2l14er5xgm0"
           }
         ]
       },
       {
-        "id": "e2afa28fmphc8rwjau5i8o4i",
+        "id": "o6519csu3g26q2l14er5xgm0",
         "children": [
+          {
+            "id": "e2afa28fmphc8rwjau5i8o4i"
+          },
           {
             "id": "t6sf0kit60yj7myagyedwwbb"
-          },
-          {
-            "id": "q4ut2uh53kj7n1v3oe9zcmlc"
           }
         ]
       },
       {
-        "id": "u8d2m4bi7n7iklyr180fytlw",
+        "id": "q4ut2uh53kj7n1v3oe9zcmlc",
         "children": [
+          {
+            "id": "u8d2m4bi7n7iklyr180fytlw"
+          },
           {
             "id": "fq350s3lu742h77rgnoaf3v0"
-          },
-          {
-            "id": "rlbwkw98nhr9nsr9igqg1kgd"
           }
         ]
       },
       {
-        "id": "ywlg6uresukqqea0q0adgpbt",
+        "id": "rlbwkw98nhr9nsr9igqg1kgd",
         "children": [
           {
-            "id": "dg9wu3czun31hx6qyswd1bsv"
+            "id": "ywlg6uresukqqea0q0adgpbt"
           }
         ]
       },
       {
-        "id": "jht0ub8vm9dhkhhci7wtb1iw",
-        "children": [
-          {
-            "id": "nyyp0oil8b89zqjobbr840qu"
-          },
-          {
-            "id": "efl9c6qv7udap4do6jzxo9rv"
-          }
-        ]
-      },
-      {
-        "id": "gxw3394tmk0j5aw70clftx8q",
-        "children": [
-          {
-            "id": "egb8ntczy87k6gfjyv9qtcmk"
-          },
-          {
-            "id": "js8swiyma41w8k7blu8jkbh6"
-          },
-          {
-            "id": "vaxextn8jpigu5geyqthw45h"
-          }
-        ]
-      },
-      {
-        "id": "r7pw3wfef5tqoku169vu5zul"
-      },
-      {
-        "id": "g3oww0ynj2i1rvhur2qj8rov"
+        "id": "dg9wu3czun31hx6qyswd1bsv"
       }
     ]
   },
   "constraints": {
-    "e9hrs3zzb9v0vg587n1wvdzl": {
+    "jht0ub8vm9dhkhhci7wtb1iw": {
       "type": "ImpliesTerm",
       "operands": [
         {
           "type": "FeatureTerm",
           "operands": [
-            "ywlg6uresukqqea0q0adgpbt"
+            "rlbwkw98nhr9nsr9igqg1kgd"
           ]
         },
         {
           "type": "FeatureTerm",
           "operands": [
-            "fq350s3lu742h77rgnoaf3v0"
+            "u8d2m4bi7n7iklyr180fytlw"
           ]
         }
       ]
     },
-    "ar9qiv044vacohrubn36rxf9": {
+    "nyyp0oil8b89zqjobbr840qu": {
       "type": "ImpliesTerm",
       "operands": [
         {
           "type": "FeatureTerm",
           "operands": [
-            "jht0ub8vm9dhkhhci7wtb1iw"
+            "dg9wu3czun31hx6qyswd1bsv"
           ]
         },
         {
           "type": "FeatureTerm",
           "operands": [
-            "ywlg6uresukqqea0q0adgpbt"
-          ]
-        }
-      ]
-    },
-    "wm8agjvo3nktf079igbr0cl9": {
-      "type": "ImpliesTerm",
-      "operands": [
-        {
-          "type": "FeatureTerm",
-          "operands": [
-            "gxw3394tmk0j5aw70clftx8q"
-          ]
-        },
-        {
-          "type": "FeatureTerm",
-          "operands": [
-            "jht0ub8vm9dhkhhci7wtb1iw"
+            "rlbwkw98nhr9nsr9igqg1kgd"
           ]
         }
       ]
