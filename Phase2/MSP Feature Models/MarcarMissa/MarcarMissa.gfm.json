@@ -1,0 +1,230 @@
+{
+  "id": "f57jdyjrrne32r1yrnknh142",
+  "name": "Marcar Missa",
+  "timestamp": "2026-12-01T18:00:00.000Z",
+  "features": {
+    "rfmrlf3loot033crsfcr3vey": {
+      "name": "Marcar Missa",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "q61u0fhrhd7ipuuoqraskr4r": {
+      "name": "Consulta de Missas",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "o7e9irrzalzfxz9a9aedbcui": {
+      "name": "Missas Planeadas",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "ab5dbg2dmj5mocx2cmct7642": {
+      "name": "Data e Hora",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "w7g0zegtzpwffalbp6pcdtan": {
+      "name": "Local",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "aatkym2f15gvwlpcfi02c6fj": {
+      "name": "Inscrição",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "y24bv5lkn6emm5di5g60hx9h": {
+      "name": "Selecionar Missa",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "egs5bz4vuq8ud1zovgz507ju": {
+      "name": "ID do Idoso",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "s3mq9firh3kyqo0zj7kbla7i": {
+      "name": "Verificação de Vagas",
+      "optional": false,
+      "type": "XOR",
+      "note": ""
+    },
+    "wtjjbsizk7o3bxcydh8792at": {
+      "name": "Sem Vagas",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "duh38dgoojvlyx1m47i3zc6i": {
+      "name": "Uma Vaga",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "dzglgm7wzd3cbkin8zzvnqoi": {
+      "name": "Várias Vagas",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "pszuucemxhdd1m5e4ehkropx": {
+      "name": "Convidados",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "c0v9xc908bguqngyecmbjlwa": {
+      "name": "Quantidade de Convidados",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "fgwkaxhfr8iqh6nshb7in6ze": {
+      "name": "Validar Lugares",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "hxihilln7yn5835zcsaxtksy": {
+      "name": "Cancelar Inscrição",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "qusjqi21rek5tq2zzcr3fooz": {
+      "name": "Notificações",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "xdxvbszx3a0dv1qoon63ky84": {
+      "name": "Confirmar Inscrição",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "ogazsqsztcp3lbu08pi0ya4v": {
+      "name": "Notificar Falta de Vagas",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "m6ywf0t8d597lcp1klc820vp": {
+      "name": "Base de Dados de Missas",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    }
+  },
+  "tree": {
+    "id": "rfmrlf3loot033crsfcr3vey",
+    "children": [
+      {
+        "id": "q61u0fhrhd7ipuuoqraskr4r",
+        "children": [
+          {
+            "id": "o7e9irrzalzfxz9a9aedbcui"
+          },
+          {
+            "id": "ab5dbg2dmj5mocx2cmct7642"
+          },
+          {
+            "id": "w7g0zegtzpwffalbp6pcdtan"
+          }
+        ]
+      },
+      {
+        "id": "aatkym2f15gvwlpcfi02c6fj",
+        "children": [
+          {
+            "id": "y24bv5lkn6emm5di5g60hx9h"
+          },
+          {
+            "id": "egs5bz4vuq8ud1zovgz507ju"
+          }
+        ]
+      },
+      {
+        "id": "s3mq9firh3kyqo0zj7kbla7i",
+        "children": [
+          {
+            "id": "wtjjbsizk7o3bxcydh8792at"
+          },
+          {
+            "id": "duh38dgoojvlyx1m47i3zc6i"
+          },
+          {
+            "id": "dzglgm7wzd3cbkin8zzvnqoi"
+          }
+        ]
+      },
+      {
+        "id": "pszuucemxhdd1m5e4ehkropx",
+        "children": [
+          {
+            "id": "c0v9xc908bguqngyecmbjlwa"
+          },
+          {
+            "id": "fgwkaxhfr8iqh6nshb7in6ze"
+          }
+        ]
+      },
+      {
+        "id": "hxihilln7yn5835zcsaxtksy"
+      },
+      {
+        "id": "qusjqi21rek5tq2zzcr3fooz",
+        "children": [
+          {
+            "id": "xdxvbszx3a0dv1qoon63ky84"
+          },
+          {
+            "id": "ogazsqsztcp3lbu08pi0ya4v"
+          }
+        ]
+      },
+      {
+        "id": "m6ywf0t8d597lcp1klc820vp"
+      }
+    ]
+  },
+  "constraints": {
+    "x5fhab750bbl6ika5bf1j7qt": {
+      "type": "ImpliesTerm",
+      "operands": [
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "pszuucemxhdd1m5e4ehkropx"
+          ]
+        },
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "dzglgm7wzd3cbkin8zzvnqoi"
+          ]
+        }
+      ]
+    }
+  },
+  "conjectures": {},
+  "checks": {
+    "CONSISTENCY": null,
+    "CONJECTURES": null,
+    "COMMONFEATURES": null,
+    "UNIQUEFEATURES": null,
+    "DEADFEATURES": null,
+    "ATOMICSETS": null,
+    "POSSIBLECONFIGURATIONS": null,
+    "COMMONALITIES": null
+  },
+  "configurations": {}
+}

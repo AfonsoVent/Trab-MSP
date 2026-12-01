@@ -1,0 +1,246 @@
+{
+  "id": "s7kop6rnava1hij2xuovt9pq",
+  "name": "Jogos de Tabuleiro",
+  "timestamp": "2026-12-01T18:00:00.000Z",
+  "features": {
+    "okfsfxnst2z2iwle8cnnkei1": {
+      "name": "Jogos de Tabuleiro",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "wz60kk3fo7mhlr5fxbixjld5": {
+      "name": "Pedido de Jogo",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "jkvyu56m4g5znsuj1c1quaee": {
+      "name": "Escolher Jogo",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "jxs0c1x8svcb3r7uhs8hahnp": {
+      "name": "ID do Idoso",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "cx1cqb9m36ev0eaedhvsqtye": {
+      "name": "Catálogo de Jogos",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "lgw5wpiedkwscke96dsvpetl": {
+      "name": "Base de Dados de Jogos",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "h5ony2ug07usjr3tq6avr6cy": {
+      "name": "Estado do Jogo",
+      "optional": false,
+      "type": "XOR",
+      "note": ""
+    },
+    "lx7w1iul8ru1e70nqbwzfnx5": {
+      "name": "Disponível",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "zxb0sk0y8htnpe3frob5r322": {
+      "name": "Em Uso",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "mm97ze8atre71eoqc1u1ogrm": {
+      "name": "Não Existe",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "sxrzh6d2wy28h5jryzsekjal": {
+      "name": "Reserva",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "qr9viv9bkx328e5y7656qzh5": {
+      "name": "Reservar Jogo",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "t38wu5v01axxs7m05d8856vm": {
+      "name": "Confirmar Reserva",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "czlqt73e52q7m0rcmiaef2ki": {
+      "name": "Devolução",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "tdnu3vcu7c4536vtw4fbhyln": {
+      "name": "Lista de Desejos",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "x7mi2f4ruhrnuhhun562mzz4": {
+      "name": "Pedido de Adição ao Catálogo",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "yt4et3miofkrxi954hol2rqa": {
+      "name": "Notificar Administrador",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "joc0rl7ktnhtnmvf6n6gsv4s": {
+      "name": "Notificar Jogo em Uso",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    }
+  },
+  "tree": {
+    "id": "okfsfxnst2z2iwle8cnnkei1",
+    "children": [
+      {
+        "id": "wz60kk3fo7mhlr5fxbixjld5",
+        "children": [
+          {
+            "id": "jkvyu56m4g5znsuj1c1quaee"
+          },
+          {
+            "id": "jxs0c1x8svcb3r7uhs8hahnp"
+          }
+        ]
+      },
+      {
+        "id": "cx1cqb9m36ev0eaedhvsqtye",
+        "children": [
+          {
+            "id": "lgw5wpiedkwscke96dsvpetl"
+          }
+        ]
+      },
+      {
+        "id": "h5ony2ug07usjr3tq6avr6cy",
+        "children": [
+          {
+            "id": "lx7w1iul8ru1e70nqbwzfnx5"
+          },
+          {
+            "id": "zxb0sk0y8htnpe3frob5r322"
+          },
+          {
+            "id": "mm97ze8atre71eoqc1u1ogrm"
+          }
+        ]
+      },
+      {
+        "id": "sxrzh6d2wy28h5jryzsekjal",
+        "children": [
+          {
+            "id": "qr9viv9bkx328e5y7656qzh5"
+          },
+          {
+            "id": "t38wu5v01axxs7m05d8856vm"
+          }
+        ]
+      },
+      {
+        "id": "czlqt73e52q7m0rcmiaef2ki"
+      },
+      {
+        "id": "tdnu3vcu7c4536vtw4fbhyln",
+        "children": [
+          {
+            "id": "x7mi2f4ruhrnuhhun562mzz4"
+          },
+          {
+            "id": "yt4et3miofkrxi954hol2rqa"
+          }
+        ]
+      },
+      {
+        "id": "joc0rl7ktnhtnmvf6n6gsv4s"
+      }
+    ]
+  },
+  "constraints": {
+    "yseu8yzk4eixjbtjzxefylzv": {
+      "type": "ImpliesTerm",
+      "operands": [
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "sxrzh6d2wy28h5jryzsekjal"
+          ]
+        },
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "lx7w1iul8ru1e70nqbwzfnx5"
+          ]
+        }
+      ]
+    },
+    "rpwdl4edxj8zwt1buwf6odbc": {
+      "type": "ImpliesTerm",
+      "operands": [
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "tdnu3vcu7c4536vtw4fbhyln"
+          ]
+        },
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "mm97ze8atre71eoqc1u1ogrm"
+          ]
+        }
+      ]
+    },
+    "oetyuxv2lknr787odkjzvqc7": {
+      "type": "ImpliesTerm",
+      "operands": [
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "joc0rl7ktnhtnmvf6n6gsv4s"
+          ]
+        },
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "zxb0sk0y8htnpe3frob5r322"
+          ]
+        }
+      ]
+    }
+  },
+  "conjectures": {},
+  "checks": {
+    "CONSISTENCY": null,
+    "CONJECTURES": null,
+    "COMMONFEATURES": null,
+    "UNIQUEFEATURES": null,
+    "DEADFEATURES": null,
+    "ATOMICSETS": null,
+    "POSSIBLECONFIGURATIONS": null,
+    "COMMONALITIES": null
+  },
+  "configurations": {}
+}
