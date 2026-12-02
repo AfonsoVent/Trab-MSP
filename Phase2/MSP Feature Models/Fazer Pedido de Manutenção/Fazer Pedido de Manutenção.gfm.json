@@ -1,0 +1,227 @@
+{
+  "id": "ot2h1y3o1nede2z4x2m3dnu7",
+  "name": "Fazer Pedido de Manutenção",
+  "timestamp": "2026-12-02T15:39:23.060Z",
+  "features": {
+    "as416eckz4mjn2e95ogfemv4": {
+      "name": "Fazer Pedido de Manutenção",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "nz1s0jyfj95uzzbvs5pj9nvo": {
+      "name": "Submissão de Pedido",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "zqmws5oa4p0j5n04815r3leo": {
+      "name": "Registo do Pedido",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "ipk70eu9eb04lrxbzl85m2f6": {
+      "name": "Validação pelo Técnico",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "tp4axvkg5ugh26wqsc8dbx2w": {
+      "name": "Notificações ao Funcionário",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "kyph65lnyrtgg3gacgzm9896": {
+      "name": "id Funcionário",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "gscdkja5o5afwj1bjuqxfj01": {
+      "name": "Dados de Pedido",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "e9wt2ruojtgdwnhcbl21ar3x": {
+      "name": "Estado",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "zt09mgmuzk3hg74s5es2p2ui": {
+      "name": "Data de Criação",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "vo0na8x8xhc5ax57dv8yrefs": {
+      "name": "Base de Dados de Pedidos",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "dl2enugyh5tuzwkx2pb7fbty": {
+      "name": "Técnico",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "re6yjwcxhhi8w0acrpuf1ukl": {
+      "name": "Nota do Técnico",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "mmzx6d0zff8sl2mjyrip8xmp": {
+      "name": "Resultado",
+      "optional": false,
+      "type": "XOR",
+      "note": ""
+    },
+    "clfv5232ec0w9quvmj2b9ezh": {
+      "name": "Notificação Estado do Pedido",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "nubqdp79dbzh3ymjvppwew49": {
+      "name": "Descrição do Pedido",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "m8sm8yiw303lpo8svs6171a1": {
+      "name": "Localização",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "fkwwi2041ndfvbpivkdlokgm": {
+      "name": "Prioridade",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "jitsnjzzjbw53t6rjpbsme0d": {
+      "name": "Inválido",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "gqwfxyeotx9c8wyulk1v0l5n": {
+      "name": "Válido",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "yuw3zn3n933jhuho4k7itwd0": {
+      "name": "Notificar Cancelamento",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "fqi3668eiqj0i901jl1rx88z": {
+      "name": "Atualizar Conclusão do Pedido",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    }
+  },
+  "tree": {
+    "id": "as416eckz4mjn2e95ogfemv4",
+    "children": [
+      {
+        "id": "nz1s0jyfj95uzzbvs5pj9nvo",
+        "children": [
+          {
+            "id": "kyph65lnyrtgg3gacgzm9896"
+          },
+          {
+            "id": "gscdkja5o5afwj1bjuqxfj01",
+            "children": [
+              {
+                "id": "nubqdp79dbzh3ymjvppwew49"
+              },
+              {
+                "id": "m8sm8yiw303lpo8svs6171a1"
+              },
+              {
+                "id": "fkwwi2041ndfvbpivkdlokgm"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zqmws5oa4p0j5n04815r3leo",
+        "children": [
+          {
+            "id": "e9wt2ruojtgdwnhcbl21ar3x"
+          },
+          {
+            "id": "zt09mgmuzk3hg74s5es2p2ui"
+          },
+          {
+            "id": "vo0na8x8xhc5ax57dv8yrefs"
+          }
+        ]
+      },
+      {
+        "id": "ipk70eu9eb04lrxbzl85m2f6",
+        "children": [
+          {
+            "id": "dl2enugyh5tuzwkx2pb7fbty"
+          },
+          {
+            "id": "re6yjwcxhhi8w0acrpuf1ukl"
+          },
+          {
+            "id": "mmzx6d0zff8sl2mjyrip8xmp",
+            "children": [
+              {
+                "id": "jitsnjzzjbw53t6rjpbsme0d",
+                "children": [
+                  {
+                    "id": "yuw3zn3n933jhuho4k7itwd0"
+                  }
+                ]
+              },
+              {
+                "id": "gqwfxyeotx9c8wyulk1v0l5n",
+                "children": [
+                  {
+                    "id": "fqi3668eiqj0i901jl1rx88z"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tp4axvkg5ugh26wqsc8dbx2w",
+        "children": [
+          {
+            "id": "clfv5232ec0w9quvmj2b9ezh"
+          }
+        ]
+      }
+    ]
+  },
+  "constraints": {},
+  "conjectures": {},
+  "checks": {
+    "CONSISTENCY": null,
+    "CONJECTURES": null,
+    "COMMONFEATURES": null,
+    "UNIQUEFEATURES": null,
+    "DEADFEATURES": null,
+    "ATOMICSETS": null,
+    "POSSIBLECONFIGURATIONS": null,
+    "COMMONALITIES": null
+  },
+  "configurations": {}
+}

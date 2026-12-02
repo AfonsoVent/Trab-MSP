@@ -1,0 +1,98 @@
+{
+  "id": "vj7k6hmi88y7ymmeb0aze3o9",
+  "name": "Gestão de Turnos",
+  "timestamp": "2026-12-02T16:24:23.628Z",
+  "features": {
+    "zza8lalk59z5w667kxynozdf": {
+      "name": "Gestão de Turnos",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "yl0jk8sbibmhpq5sp63y8aqp": {
+      "name": "Atribuição de Turno",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "f264qxhdzwob3q5ste2x6tpy": {
+      "name": "Base de Dados de Turnos",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "kpoqbgsu1zviro8fjfplhhrr": {
+      "name": "Validação de Turno",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "r46rrha6gi2l89oj5jnrezm2": {
+      "name": "Notificação de Turno a Funcionário",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "ulo57w9n7x75034it69olb9b": {
+      "name": "id Funcionário",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "wf6121gu8rhvwmyusbndnqbv": {
+      "name": "Horário de Turno",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "j4h0j4og1zzv67i23np8uy35": {
+      "name": "Sem sobreposições",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    }
+  },
+  "tree": {
+    "id": "zza8lalk59z5w667kxynozdf",
+    "children": [
+      {
+        "id": "yl0jk8sbibmhpq5sp63y8aqp",
+        "children": [
+          {
+            "id": "ulo57w9n7x75034it69olb9b"
+          },
+          {
+            "id": "wf6121gu8rhvwmyusbndnqbv"
+          }
+        ]
+      },
+      {
+        "id": "f264qxhdzwob3q5ste2x6tpy"
+      },
+      {
+        "id": "kpoqbgsu1zviro8fjfplhhrr",
+        "children": [
+          {
+            "id": "j4h0j4og1zzv67i23np8uy35"
+          }
+        ]
+      },
+      {
+        "id": "r46rrha6gi2l89oj5jnrezm2"
+      }
+    ]
+  },
+  "constraints": {},
+  "conjectures": {},
+  "checks": {
+    "CONSISTENCY": null,
+    "CONJECTURES": null,
+    "COMMONFEATURES": null,
+    "UNIQUEFEATURES": null,
+    "DEADFEATURES": null,
+    "ATOMICSETS": null,
+    "POSSIBLECONFIGURATIONS": null,
+    "COMMONALITIES": null
+  },
+  "configurations": {}
+}
