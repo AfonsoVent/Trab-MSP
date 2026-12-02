@@ -1,19 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<bpmn:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_0x01vvs" targetNamespace="http://bpmn.io/schema/bpmn" exporter="bpmn-js (https://demo.bpmn.io)" exporterVersion="18.33.0">
+<bpmn:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_0x01vvs" targetNamespace="http://bpmn.io/schema/bpmn" exporter="bpmn-js (https://demo.bpmn.io)" exporterVersion="18.33.1">
   <bpmn:collaboration id="Collaboration_18x2d2c">
     <bpmn:participant id="Participant_1x95lfy" name="Idoso" processRef="Process_03iibt0" />
     <bpmn:participant id="Participant_1929iwa" name="Sistema Elderly Health - Detetar Queda" processRef="Process_0larrgt" />
     <bpmn:participant id="Participant_1g68d03" name="Enfermeiro" processRef="Process_12qqh5l" />
+    <bpmn:participant id="Participant_0q9gqg3" name="Fogão" processRef="Process_1xx9k1s" />
     <bpmn:messageFlow id="Flow_143t4p0" sourceRef="Activity_1ndm1eo" targetRef="Participant_1x95lfy" />
     <bpmn:messageFlow id="Flow_0esamul" sourceRef="Participant_1x95lfy" targetRef="Activity_1ahu1b0" />
     <bpmn:messageFlow id="Flow_0zi0b93" sourceRef="Activity_1fvvlmf" targetRef="Participant_1g68d03" />
+    <bpmn:messageFlow id="Flow_1o3imfp" sourceRef="Participant_0q9gqg3" targetRef="Event_03rkc4l" />
   </bpmn:collaboration>
   <bpmn:process id="Process_03iibt0" />
   <bpmn:process id="Process_0larrgt">
-    <bpmn:startEvent id="Event_03rkc4l" name="Obter Sinal de Queda">
-      <bpmn:outgoing>Flow_1qo8594</bpmn:outgoing>
-      <bpmn:signalEventDefinition id="SignalEventDefinition_10nut7v" />
-    </bpmn:startEvent>
     <bpmn:sendTask id="Activity_1ndm1eo" name="Enviar questão sobre ajuda">
       <bpmn:incoming>Flow_1qo8594</bpmn:incoming>
       <bpmn:outgoing>Flow_1hd0mg0</bpmn:outgoing>
@@ -64,23 +62,22 @@
     <bpmn:sequenceFlow id="Flow_1320hbm" sourceRef="Gateway_1h2l92q" targetRef="Activity_1fvvlmf" />
     <bpmn:sequenceFlow id="Flow_19ym0gs" sourceRef="Activity_1vgk6fa" targetRef="Event_0qzr7kw" />
     <bpmn:sequenceFlow id="Flow_0yrxbnf" sourceRef="Activity_1fvvlmf" targetRef="Activity_1vgk6fa" />
+    <bpmn:startEvent id="Event_03rkc4l" name="Obter Sinal de Queda">
+      <bpmn:outgoing>Flow_1qo8594</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="MessageEventDefinition_0l3y9du" />
+    </bpmn:startEvent>
   </bpmn:process>
   <bpmn:process id="Process_12qqh5l" />
+  <bpmn:process id="Process_1xx9k1s" />
   <bpmndi:BPMNDiagram id="BPMNDiagram_1">
     <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Collaboration_18x2d2c">
       <bpmndi:BPMNShape id="Participant_1x95lfy_di" bpmnElement="Participant_1x95lfy" isHorizontal="true">
-        <dc:Bounds x="160" y="190" width="1053" height="90" />
+        <dc:Bounds x="160" y="220" width="1053" height="60" />
         <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Participant_1929iwa_di" bpmnElement="Participant_1929iwa" isHorizontal="true">
         <dc:Bounds x="160" y="310" width="1053" height="330" />
         <bpmndi:BPMNLabel />
-      </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Event_1w9q1me_di" bpmnElement="Event_03rkc4l">
-        <dc:Bounds x="222" y="422" width="36" height="36" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="205" y="465" width="71" height="27" />
-        </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Activity_1ox1tr9_di" bpmnElement="Activity_1ndm1eo">
         <dc:Bounds x="310" y="400" width="100" height="80" />
@@ -123,6 +120,12 @@
           <dc:Bounds x="1038" y="375" width="45" height="27" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Event_1abotn0_di" bpmnElement="Event_03rkc4l">
+        <dc:Bounds x="222" y="422" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="205" y="465" width="71" height="27" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Event_0jbmpqt_di" bpmnElement="Event_0yxvhrk">
         <dc:Bounds x="562" y="462" width="36" height="36" />
         <bpmndi:BPMNLabel>
@@ -149,7 +152,7 @@
         <di:waypoint x="780" y="475" />
         <di:waypoint x="780" y="515" />
         <bpmndi:BPMNLabel>
-          <dc:Bounds x="707" y="418" width="19" height="14" />
+          <dc:Bounds x="707" y="418" width="33" height="14" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Flow_06dp4vw_di" bpmnElement="Flow_06dp4vw">
@@ -177,7 +180,11 @@
         <di:waypoint x="1010" y="540" />
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNShape id="Participant_1g68d03_di" bpmnElement="Participant_1g68d03" isHorizontal="true">
-        <dc:Bounds x="160" y="80" width="1053" height="90" />
+        <dc:Bounds x="160" y="150" width="1053" height="60" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="BPMNShape_0a7dgw7" bpmnElement="Participant_0q9gqg3" isHorizontal="true">
+        <dc:Bounds x="160" y="80" width="1053" height="60" />
         <bpmndi:BPMNLabel />
       </bpmndi:BPMNShape>
       <bpmndi:BPMNEdge id="DataOutputAssociation_0uz5ppm_di" bpmnElement="DataOutputAssociation_0uz5ppm">
@@ -194,7 +201,11 @@
       </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Flow_0zi0b93_di" bpmnElement="Flow_0zi0b93">
         <di:waypoint x="927" y="500" />
-        <di:waypoint x="927" y="170" />
+        <di:waypoint x="927" y="210" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_1o3imfp_di" bpmnElement="Flow_1o3imfp">
+        <di:waypoint x="240" y="140" />
+        <di:waypoint x="240" y="422" />
       </bpmndi:BPMNEdge>
     </bpmndi:BPMNPlane>
   </bpmndi:BPMNDiagram>
