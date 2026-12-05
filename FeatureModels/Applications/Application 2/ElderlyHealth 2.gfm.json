@@ -1,0 +1,179 @@
+{
+  "id": "iv3jgvokeewznrvgqd9tth5k",
+  "name": "ElderlyHealth 1",
+  "timestamp": "2026-12-05T17:21:45.948Z",
+  "features": {
+    "ewj7cax0s0qzzn7epif4y1ka": {
+      "name": "ElderlyHealth 2",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "z1b4cialfc4vzfu66k2tbko9": {
+      "name": "Adicionar Contacto Familiar",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "p3cnkm0ypahtnw63r0mnyte8": {
+      "name": "Analisar Pressão Arterial",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "q4xcstyre1iowdec0ib7f7mw": {
+      "name": "Cortar Gás",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "rmguoqpe8gsyyyn9ev9wf8zc": {
+      "name": "Detetar Queda",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "x9xehidflpwimlide5f22b7e": {
+      "name": "Fazer Pedido de Manutenção",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "lw20okoo4brrejzqsmg2ww8v": {
+      "name": "Gestão de Turnos",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "ppna0xbwgyk16463gh0anm68": {
+      "name": "Jogos de Tabuleiro",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "fmnnpql5odw12iv14mcqhpmo": {
+      "name": "Marcar Missa",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "jzjcq3hq4qprjkzpjex6srsv": {
+      "name": "Marcar Visita Idoso",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "zbbe3o1zfr8iya04ps2jtzzk": {
+      "name": "Refeição Especial",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "cfqhfmp9qp08qcgop5avkgu1": {
+      "name": "Registar Idoso",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "l3nnhrizrqzpkh4erhosgzwn": {
+      "name": "Alta Hospitalar",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "zsc596f5dfjzfbuskfkvvbb2": {
+      "name": "Pedido de Jogo",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "ev0c7tgb1cp4xhbkb5utwqam": {
+      "name": "Estado do Jogo",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "i0ulgnpsep8obudi1uwq2xbb": {
+      "name": "Reserva",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "kkhl7gq0fd5ad6uvdykcytfz": {
+      "name": "Disponível",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    }
+  },
+  "tree": {
+    "id": "ewj7cax0s0qzzn7epif4y1ka",
+    "children": [
+      {
+        "id": "z1b4cialfc4vzfu66k2tbko9"
+      },
+      {
+        "id": "p3cnkm0ypahtnw63r0mnyte8"
+      },
+      {
+        "id": "q4xcstyre1iowdec0ib7f7mw"
+      },
+      {
+        "id": "rmguoqpe8gsyyyn9ev9wf8zc"
+      },
+      {
+        "id": "x9xehidflpwimlide5f22b7e"
+      },
+      {
+        "id": "lw20okoo4brrejzqsmg2ww8v"
+      },
+      {
+        "id": "ppna0xbwgyk16463gh0anm68",
+        "children": [
+          {
+            "id": "zsc596f5dfjzfbuskfkvvbb2"
+          },
+          {
+            "id": "ev0c7tgb1cp4xhbkb5utwqam",
+            "children": [
+              {
+                "id": "kkhl7gq0fd5ad6uvdykcytfz"
+              }
+            ]
+          },
+          {
+            "id": "i0ulgnpsep8obudi1uwq2xbb"
+          }
+        ]
+      },
+      {
+        "id": "fmnnpql5odw12iv14mcqhpmo"
+      },
+      {
+        "id": "jzjcq3hq4qprjkzpjex6srsv"
+      },
+      {
+        "id": "zbbe3o1zfr8iya04ps2jtzzk"
+      },
+      {
+        "id": "cfqhfmp9qp08qcgop5avkgu1"
+      },
+      {
+        "id": "l3nnhrizrqzpkh4erhosgzwn"
+      }
+    ]
+  },
+  "constraints": {},
+  "conjectures": {},
+  "checks": {
+    "CONSISTENCY": null,
+    "CONJECTURES": null,
+    "COMMONFEATURES": null,
+    "UNIQUEFEATURES": null,
+    "DEADFEATURES": null,
+    "ATOMICSETS": null,
+    "POSSIBLECONFIGURATIONS": null,
+    "COMMONALITIES": null
+  },
+  "configurations": {}
+}
