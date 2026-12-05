@@ -1,0 +1,156 @@
+{
+  "id": "gjlzk6dlxz7f3dxrbt8x3i5s",
+  "name": "Marcar Missa",
+  "timestamp": "2026-12-05T16:56:03.944Z",
+  "features": {
+    "rst2vhibkvqwbly2te86jcjc": {
+      "name": "Marcar Missa",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "kr5btv2qzzen8xm7dvd0iosy": {
+      "name": "Consultar Missas",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "i80tb56ybxv0q4jgtgkl2j69": {
+      "name": "Inscrição",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "ol6jf5xf8k971fuaxqw0knv8": {
+      "name": "Notificações",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "zhvohpqc6t4nq5wpbn7hapdr": {
+      "name": "Convidados",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "z43rqwusw8ts3q7d12rul49c": {
+      "name": "Convidar Sacerdotes",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "i792mq5wplowor4hntam18o3": {
+      "name": "Número de Vagas",
+      "optional": false,
+      "type": "XOR",
+      "note": ""
+    },
+    "hdfgnefvzmwhnt6ht0k9wdes": {
+      "name": "id do Idoso",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "vnr2us088l895c8ou922k5q7": {
+      "name": "id Sacerdote ",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "vbw30ihzs12etekwkgjrir24": {
+      "name": "Sem vagas",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "i3ru837rwxfht6ftlpth9w4x": {
+      "name": "Uma Vaga",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "o7h4m6ibjjbh9dfxc4cen5mu": {
+      "name": "Mais que Uma Vaga",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    }
+  },
+  "tree": {
+    "id": "rst2vhibkvqwbly2te86jcjc",
+    "children": [
+      {
+        "id": "kr5btv2qzzen8xm7dvd0iosy",
+        "children": [
+          {
+            "id": "i792mq5wplowor4hntam18o3",
+            "children": [
+              {
+                "id": "vbw30ihzs12etekwkgjrir24"
+              },
+              {
+                "id": "i3ru837rwxfht6ftlpth9w4x"
+              },
+              {
+                "id": "o7h4m6ibjjbh9dfxc4cen5mu"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "i80tb56ybxv0q4jgtgkl2j69",
+        "children": [
+          {
+            "id": "hdfgnefvzmwhnt6ht0k9wdes"
+          }
+        ]
+      },
+      {
+        "id": "ol6jf5xf8k971fuaxqw0knv8"
+      },
+      {
+        "id": "zhvohpqc6t4nq5wpbn7hapdr"
+      },
+      {
+        "id": "z43rqwusw8ts3q7d12rul49c",
+        "children": [
+          {
+            "id": "vnr2us088l895c8ou922k5q7"
+          }
+        ]
+      }
+    ]
+  },
+  "constraints": {
+    "re0a0e6l9lipundz5r4wjkzz": {
+      "type": "ImpliesTerm",
+      "operands": [
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "zhvohpqc6t4nq5wpbn7hapdr"
+          ]
+        },
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "o7h4m6ibjjbh9dfxc4cen5mu"
+          ]
+        }
+      ]
+    }
+  },
+  "conjectures": {},
+  "checks": {
+    "CONSISTENCY": null,
+    "CONJECTURES": null,
+    "COMMONFEATURES": null,
+    "UNIQUEFEATURES": null,
+    "DEADFEATURES": null,
+    "ATOMICSETS": null,
+    "POSSIBLECONFIGURATIONS": null,
+    "COMMONALITIES": null
+  },
+  "configurations": {}
+}
