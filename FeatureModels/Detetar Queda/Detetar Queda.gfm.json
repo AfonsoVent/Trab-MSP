@@ -1,0 +1,223 @@
+{
+  "id": "e4n3kx3j69ddj4sxesgyppxr",
+  "name": "Detetar Queda",
+  "timestamp": "2026-12-05T16:36:04.538Z",
+  "features": {
+    "xlbtihvfdm7hxrm6uzt6byj0": {
+      "name": "Detetar Queda",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "ycmstvfnc5cpw6cktwnq7ow2": {
+      "name": "Deteção da Queda",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "kw83ziz9z5huokxcbgrb9dsc": {
+      "name": "Confirmação de Queda",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "c1vd2w8ektnsxklsnephqv9w": {
+      "name": "Notificação a Enfermeiros",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "s4tahhvg2vvzv47t6p7gd30n": {
+      "name": "Registo de Incidente",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "yku1svfaims5bbqjbdir1nbb": {
+      "name": "Sensor de Queda",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "iy8skyp7s6if8adtfxxp7qvs": {
+      "name": "Localização",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "tfnitqqtjjcqh2rolkdrijuh": {
+      "name": "Questão a Idoso",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "hxf3gg5p5a7wwbvc48hffs1b": {
+      "name": "Resposta de Idoso",
+      "optional": false,
+      "type": "XOR",
+      "note": ""
+    },
+    "jj7wifo0waigbb016rmcznn1": {
+      "name": "TimeOut de 1 minuto",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "vqi3zp468xsyl6s6mlcypj0z": {
+      "name": "Informação da Queda",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "uy6sxgvo0f3uf4xlu5ekxidb": {
+      "name": "Ajuda desnecessária",
+      "optional": false,
+      "type": "XOR",
+      "note": ""
+    },
+    "tkwhk3pwpcaworzevkdhfxv8": {
+      "name": "Ajuda necessária",
+      "optional": false,
+      "type": "GENOR",
+      "min": 1,
+      "max": 1,
+      "note": ""
+    },
+    "o2ok9rhdcbavz0l11kua0u8n": {
+      "name": "Contagem Decrescente",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "exvavmln4n8iy4o5aybkh4pi": {
+      "name": "Ajuda necessária",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    }
+  },
+  "tree": {
+    "id": "xlbtihvfdm7hxrm6uzt6byj0",
+    "children": [
+      {
+        "id": "ycmstvfnc5cpw6cktwnq7ow2",
+        "children": [
+          {
+            "id": "yku1svfaims5bbqjbdir1nbb"
+          },
+          {
+            "id": "iy8skyp7s6if8adtfxxp7qvs"
+          }
+        ]
+      },
+      {
+        "id": "kw83ziz9z5huokxcbgrb9dsc",
+        "children": [
+          {
+            "id": "tfnitqqtjjcqh2rolkdrijuh"
+          },
+          {
+            "id": "hxf3gg5p5a7wwbvc48hffs1b",
+            "children": [
+              {
+                "id": "uy6sxgvo0f3uf4xlu5ekxidb"
+              },
+              {
+                "id": "tkwhk3pwpcaworzevkdhfxv8"
+              }
+            ]
+          },
+          {
+            "id": "jj7wifo0waigbb016rmcznn1",
+            "children": [
+              {
+                "id": "o2ok9rhdcbavz0l11kua0u8n",
+                "children": [
+                  {
+                    "id": "exvavmln4n8iy4o5aybkh4pi"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "c1vd2w8ektnsxklsnephqv9w",
+        "children": [
+          {
+            "id": "vqi3zp468xsyl6s6mlcypj0z"
+          }
+        ]
+      },
+      {
+        "id": "s4tahhvg2vvzv47t6p7gd30n"
+      }
+    ]
+  },
+  "constraints": {
+    "x4j1i4y6wsn5s0lzrpo9xjxn": {
+      "type": "ImpliesTerm",
+      "operands": [
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "exvavmln4n8iy4o5aybkh4pi"
+          ]
+        },
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "c1vd2w8ektnsxklsnephqv9w"
+          ]
+        }
+      ]
+    },
+    "towf8dc15rkwold7vjypm83k": {
+      "type": "ImpliesTerm",
+      "operands": [
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "s4tahhvg2vvzv47t6p7gd30n"
+          ]
+        },
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "c1vd2w8ektnsxklsnephqv9w"
+          ]
+        }
+      ]
+    },
+    "ympq26gu8cuqu56f4szuxjji": {
+      "type": "ImpliesTerm",
+      "operands": [
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "tkwhk3pwpcaworzevkdhfxv8"
+          ]
+        },
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "c1vd2w8ektnsxklsnephqv9w"
+          ]
+        }
+      ]
+    }
+  },
+  "conjectures": {},
+  "checks": {
+    "CONSISTENCY": null,
+    "CONJECTURES": null,
+    "COMMONFEATURES": null,
+    "UNIQUEFEATURES": null,
+    "DEADFEATURES": null,
+    "ATOMICSETS": null,
+    "POSSIBLECONFIGURATIONS": null,
+    "COMMONALITIES": null
+  },
+  "configurations": {}
+}
