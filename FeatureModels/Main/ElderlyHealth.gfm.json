@@ -1,0 +1,139 @@
+{
+  "id": "c3q2lox4454usmd07mhvp2ts",
+  "name": "ElderlyHealth",
+  "timestamp": "2026-12-05T16:10:08.821Z",
+  "features": {
+    "myr7n0zk1wrkdnmz1fflsutv": {
+      "name": "ElderlyHealth",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "w9uo0zsrx9e5ag9f954rpmkg": {
+      "name": "Adicionar Contacto Familiar",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "l8ykimo562li97pl4tq6wf26": {
+      "name": "Alta Hospitalar",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "a0mvec5u8xey1dz2lsmu56d2": {
+      "name": "Analisar Pressão Arterial",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "spqyuh7t7gpa10ii8dmfv37l": {
+      "name": "Cortar Gás",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "g5chkdandcs63ehkubgrvy00": {
+      "name": "Detetar Queda",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "nvvw2qsw9kubpzhjb33vgu35": {
+      "name": "Fazer Pedido de Manutenção",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "uuddv7jgfjviuqnvuzdvsd1m": {
+      "name": "Gestão de Turnos",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "p2jo16axybat1562pwd2xipf": {
+      "name": "Jogos de Tabuleiro",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "kvtgt2r10eefbmu8dj2x3puh": {
+      "name": "Marcar Visita Idoso",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "p9soct733ihx9p3epkk9s1z4": {
+      "name": "Marcar Missa",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "egxa774cb5ee5qt2868oae3t": {
+      "name": "Refeição Especial",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "ajkx6oblt3o3wpmxbewnvw0w": {
+      "name": "Registar Idoso",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    }
+  },
+  "tree": {
+    "id": "myr7n0zk1wrkdnmz1fflsutv",
+    "children": [
+      {
+        "id": "w9uo0zsrx9e5ag9f954rpmkg"
+      },
+      {
+        "id": "l8ykimo562li97pl4tq6wf26"
+      },
+      {
+        "id": "a0mvec5u8xey1dz2lsmu56d2"
+      },
+      {
+        "id": "spqyuh7t7gpa10ii8dmfv37l"
+      },
+      {
+        "id": "g5chkdandcs63ehkubgrvy00"
+      },
+      {
+        "id": "nvvw2qsw9kubpzhjb33vgu35"
+      },
+      {
+        "id": "uuddv7jgfjviuqnvuzdvsd1m"
+      },
+      {
+        "id": "p2jo16axybat1562pwd2xipf"
+      },
+      {
+        "id": "kvtgt2r10eefbmu8dj2x3puh"
+      },
+      {
+        "id": "p9soct733ihx9p3epkk9s1z4"
+      },
+      {
+        "id": "egxa774cb5ee5qt2868oae3t"
+      },
+      {
+        "id": "ajkx6oblt3o3wpmxbewnvw0w"
+      }
+    ]
+  },
+  "constraints": {},
+  "conjectures": {},
+  "checks": {
+    "CONSISTENCY": null,
+    "CONJECTURES": null,
+    "COMMONFEATURES": null,
+    "UNIQUEFEATURES": null,
+    "DEADFEATURES": null,
+    "ATOMICSETS": null,
+    "POSSIBLECONFIGURATIONS": null,
+    "COMMONALITIES": null
+  },
+  "configurations": {}
+}
