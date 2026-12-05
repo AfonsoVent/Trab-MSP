@@ -1,7 +1,7 @@
 {
   "id": "e4n3kx3j69ddj4sxesgyppxr",
   "name": "Detetar Queda",
-  "timestamp": "2026-11-28T17:28:11.982Z",
+  "timestamp": "2026-12-05T16:36:04.538Z",
   "features": {
     "xlbtihvfdm7hxrm6uzt6byj0": {
       "name": "Detetar Queda",
@@ -84,7 +84,7 @@
       "note": ""
     },
     "o2ok9rhdcbavz0l11kua0u8n": {
-      "name": "Contagem Descrescente",
+      "name": "Contagem Decrescente",
       "optional": true,
       "type": "FEATURE",
       "note": ""
@@ -156,36 +156,19 @@
     ]
   },
   "constraints": {
-    "p4m6sppe9945po4k8vizbrao": {
-      "type": "ImpliesTerm",
-      "operands": [
-        {
-          "type": "FeatureTerm",
-          "operands": [
-            "c1vd2w8ektnsxklsnephqv9w"
-          ]
-        },
-        {
-          "type": "FeatureTerm",
-          "operands": [
-            "tkwhk3pwpcaworzevkdhfxv8"
-          ]
-        }
-      ]
-    },
     "x4j1i4y6wsn5s0lzrpo9xjxn": {
       "type": "ImpliesTerm",
       "operands": [
         {
           "type": "FeatureTerm",
           "operands": [
-            "c1vd2w8ektnsxklsnephqv9w"
+            "exvavmln4n8iy4o5aybkh4pi"
           ]
         },
         {
           "type": "FeatureTerm",
           "operands": [
-            "exvavmln4n8iy4o5aybkh4pi"
+            "c1vd2w8ektnsxklsnephqv9w"
           ]
         }
       ]
@@ -197,6 +180,23 @@
           "type": "FeatureTerm",
           "operands": [
             "s4tahhvg2vvzv47t6p7gd30n"
+          ]
+        },
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "c1vd2w8ektnsxklsnephqv9w"
+          ]
+        }
+      ]
+    },
+    "ympq26gu8cuqu56f4szuxjji": {
+      "type": "ImpliesTerm",
+      "operands": [
+        {
+          "type": "FeatureTerm",
+          "operands": [
+            "tkwhk3pwpcaworzevkdhfxv8"
           ]
         },
         {

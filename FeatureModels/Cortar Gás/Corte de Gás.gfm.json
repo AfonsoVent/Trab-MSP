@@ -1,7 +1,7 @@
 {
   "id": "h6o6qe0aqwf7qud9pw2m5f8r",
   "name": "Corte de Gás",
-  "timestamp": "2026-11-28T21:36:55.813Z",
+  "timestamp": "2026-12-05T16:27:52.803Z",
   "features": {
     "xc5o6xskufuznu3c8nboqekj": {
       "name": "Corte de Gás",
@@ -23,7 +23,7 @@
     },
     "uvw4mysnm6ja7ycst0kqw31w": {
       "name": "Corte Automático",
-      "optional": true,
+      "optional": false,
       "type": "FEATURE",
       "note": ""
     },

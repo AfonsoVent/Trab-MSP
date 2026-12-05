@@ -1,7 +1,7 @@
 {
   "id": "r6ma2t0borr3ruk39gtk1t7f",
   "name": "Analisar Pressão Arterial",
-  "timestamp": "2026-11-28T17:59:56.769Z",
+  "timestamp": "2026-12-05T16:22:12.320Z",
   "features": {
     "ecxdswu13ev2drd43bivn98d": {
       "name": "Analisar Pressão Arterial",
@@ -156,13 +156,13 @@
         {
           "type": "FeatureTerm",
           "operands": [
-            "fmcnuv9oo8eb6l5ux71pqgcr"
+            "svygjhvz2uynzwi4de7d6rs4"
           ]
         },
         {
           "type": "FeatureTerm",
           "operands": [
-            "svygjhvz2uynzwi4de7d6rs4"
+            "fmcnuv9oo8eb6l5ux71pqgcr"
           ]
         }
       ]
@@ -173,13 +173,13 @@
         {
           "type": "FeatureTerm",
           "operands": [
-            "fmcnuv9oo8eb6l5ux71pqgcr"
+            "a4yi7ip7p7jh4ly165w6bnsu"
           ]
         },
         {
           "type": "FeatureTerm",
           "operands": [
-            "a4yi7ip7p7jh4ly165w6bnsu"
+            "fmcnuv9oo8eb6l5ux71pqgcr"
           ]
         }
       ]
@@ -190,13 +190,13 @@
         {
           "type": "FeatureTerm",
           "operands": [
-            "vqmve25bcx5ppma9o3845jm6"
+            "svygjhvz2uynzwi4de7d6rs4"
           ]
         },
         {
           "type": "FeatureTerm",
           "operands": [
-            "svygjhvz2uynzwi4de7d6rs4"
+            "vqmve25bcx5ppma9o3845jm6"
           ]
         }
       ]

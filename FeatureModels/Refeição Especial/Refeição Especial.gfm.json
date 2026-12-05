@@ -1,0 +1,87 @@
+{
+  "id": "nvybnsqhzn5g7ba15d5h21is",
+  "name": "Refeição Especial",
+  "timestamp": "2026-12-05T17:00:49.571Z",
+  "features": {
+    "qqee5q26hd0p4z1xhheko83w": {
+      "name": "Refeição Especial",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "swz2u2hp84ta6vl63gcsjs90": {
+      "name": "Pedido",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "zqykgv07yzb37mi5032n4zjg": {
+      "name": "Aprovação Enfermeiro",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "sbfg9h5jdk70hhkr3bawt0x4": {
+      "name": "Notificar Resultado",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "h7nx8tu2bzf5vkt0pzitxu0n": {
+      "name": "Informar Refeitório",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "cna9rmnvvgaj7ij787az96dl": {
+      "name": "Restrições Alimentares",
+      "optional": false,
+      "type": "FEATURE",
+      "note": ""
+    },
+    "jbuk7ayztrkepyb4leeweay6": {
+      "name": "Alergias",
+      "optional": true,
+      "type": "FEATURE",
+      "note": ""
+    }
+  },
+  "tree": {
+    "id": "qqee5q26hd0p4z1xhheko83w",
+    "children": [
+      {
+        "id": "swz2u2hp84ta6vl63gcsjs90",
+        "children": [
+          {
+            "id": "cna9rmnvvgaj7ij787az96dl"
+          },
+          {
+            "id": "jbuk7ayztrkepyb4leeweay6"
+          }
+        ]
+      },
+      {
+        "id": "zqykgv07yzb37mi5032n4zjg"
+      },
+      {
+        "id": "sbfg9h5jdk70hhkr3bawt0x4"
+      },
+      {
+        "id": "h7nx8tu2bzf5vkt0pzitxu0n"
+      }
+    ]
+  },
+  "constraints": {},
+  "conjectures": {},
+  "checks": {
+    "CONSISTENCY": null,
+    "CONJECTURES": null,
+    "COMMONFEATURES": null,
+    "UNIQUEFEATURES": null,
+    "DEADFEATURES": null,
+    "ATOMICSETS": null,
+    "POSSIBLECONFIGURATIONS": null,
+    "COMMONALITIES": null
+  },
+  "configurations": {}
+}

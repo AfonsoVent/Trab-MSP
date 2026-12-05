@@ -1,7 +1,7 @@
 {
   "id": "hseucspcgz949ti3pgkki5wj",
   "name": "Marcar Visita Idoso",
-  "timestamp": "2026-11-29T15:07:53.896Z",
+  "timestamp": "2026-12-05T16:42:01.272Z",
   "features": {
     "e3am15ox44xmp473vepv0cy5": {
       "name": "Marcar Visita Idoso",
@@ -29,7 +29,7 @@
     },
     "lo38x689kmci1qnvp160o6at": {
       "name": "Cancelamento de Visita",
-      "optional": true,
+      "optional": false,
       "type": "FEATURE",
       "note": ""
     },
@@ -74,18 +74,6 @@
       "optional": false,
       "type": "FEATURE",
       "note": ""
-    },
-    "t56qvks28vmr3p9dgk1mdy2o": {
-      "name": "Sem sobreposições",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
-    },
-    "yi2cybnwbvj3byqp04oafnot": {
-      "name": "Horário Válido",
-      "optional": false,
-      "type": "FEATURE",
-      "note": ""
     }
   },
   "tree": {
@@ -106,17 +94,7 @@
             "id": "hsacmsugv63opjpcm6a6y7hc"
           },
           {
-            "id": "yhzxoib3byr3gbto4yi0fkxh",
-            "children": [
-              {
-                "id": "t56qvks28vmr3p9dgk1mdy2o",
-                "children": [
-                  {
-                    "id": "yi2cybnwbvj3byqp04oafnot"
-                  }
-                ]
-              }
-            ]
+            "id": "yhzxoib3byr3gbto4yi0fkxh"
           }
         ]
       },
